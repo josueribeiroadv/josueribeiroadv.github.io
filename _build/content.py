@@ -69,7 +69,7 @@ PARTNERS = [
         ],
         "education": [],   # ex.: ["Bacharel em Direito — Universidade X (2015)", "Pós-graduação em ..."]
         "experience": [],  # ex.: ["Advocacia trabalhista desde 2016", ...]
-        "areas": ["civil", "empresarial", "consumidor"],
+        "areas": ["civil", "trabalhista"],
         "highlights": [
             ("Estratégia", "Análise individual de cada caso para definir o caminho jurídico mais adequado."),
             ("Tecnologia", "Atendimento 100% digital, com acompanhamento organizado e ágil."),
