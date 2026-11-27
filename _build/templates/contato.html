@@ -42,7 +42,7 @@
 
       <div data-reveal="right">
         <div class="form-card">
-          <form id="form-contato" action="https://formsubmit.co/{{ site.form_email }}" data-ajax="https://formsubmit.co/ajax/{{ site.form_email }}" method="POST" novalidate>
+          <form id="form-contato" data-wa="{{ site.whatsapp }}" action="https://formsubmit.co/{{ site.form_email }}" data-ajax="https://formsubmit.co/ajax/{{ site.form_email }}" method="POST" novalidate>
             <h2 class="h3">Solicite um atendimento</h2>
             <p class="muted" style="font-size:15.5px;margin-bottom:28px">Preencha os dados abaixo. Nossa equipe retornará o mais breve possível.</p>
             <input type="hidden" name="_subject" value="Novo atendimento pelo site Josué Ribeiro Advocacia">
@@ -89,9 +89,10 @@
           </form>
           <div class="form-success" aria-live="polite">
             <span class="card__icon">{{ m.icon('check') }}</span>
-            <h2 class="h3">Mensagem enviada com sucesso</h2>
-            <p>Obrigado pelo contato. Nossa equipe vai analisar sua solicitação e retornará em breve pelo telefone ou e-mail informado.</p>
-            <div class="btn-row" style="justify-content:center"><a class="btn" href="{{ wa(wa_sent) }}" target="_blank" rel="noopener">{{ m.icon('whatsapp') }} Adiantar pelo WhatsApp</a></div>
+            <h2 class="h3">Obrigado pelo contato!</h2>
+            <p>Recebemos sua solicitação. <strong>Em breve nossa equipe entrará em contato</strong> pelo telefone ou e-mail informado.</p>
+            <p class="form-success__wa muted" hidden style="font-size:14.5px">Para garantir o recebimento, toque no botão abaixo e envie pelo WhatsApp: sua mensagem já está preenchida.</p>
+            <div class="btn-row" style="justify-content:center"><a class="btn" href="{{ wa(wa_sent) }}" target="_blank" rel="noopener">{{ m.icon('whatsapp') }} Falar agora pelo WhatsApp</a></div>
           </div>
         </div>
       </div>

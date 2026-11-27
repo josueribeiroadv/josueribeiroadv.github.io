@@ -281,8 +281,8 @@ def main():
         "title": "Mensagem enviada | Josué Ribeiro Advocacia", "description": "Recebemos sua mensagem.",
         "noindex": True, "hide_wa": True,
     }, in_sitemap=False, simple={
-        "icon": "check", "eyebrow": "Mensagem recebida", "title": "Obrigado pelo contato.",
-        "text": "Nossa equipe vai analisar sua solicitação e retornará em breve pelo telefone ou e-mail informado.",
+        "icon": "check", "eyebrow": "Mensagem recebida", "title": "Obrigado pelo contato!",
+        "text": "Recebemos sua solicitação. Em breve nossa equipe entrará em contato pelo telefone ou e-mail informado.",
         "wa": C.wa("Olá! Acabei de enviar uma mensagem pelo site da Josué Ribeiro Advocacia."),
         "links": [("Artigos", "/artigos/"), ("Áreas de atuação", "/areas/")]})
     lp = L.privacy(SITE)

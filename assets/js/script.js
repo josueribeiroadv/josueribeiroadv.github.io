@@ -165,22 +165,45 @@
       var label = btn.innerHTML;
       btn.textContent = "Enviando…";
       var data = new FormData(form);
+      function v(id) { var el = $("#" + id, form); return el ? el.value.trim() : ""; }
+      function showThanks(viaWa) {
+        form.hidden = true;
+        var succ = $(".form-success");
+        if (succ) {
+          var note = $(".form-success__wa", succ);
+          if (note) note.hidden = !viaWa;
+          succ.classList.add("is-visible"); succ.setAttribute("tabindex", "-1"); succ.focus();
+          succ.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+        if (window.gtag) window.gtag("event", "generate_lead", { form: "contato" });
+      }
+      function sendWhatsApp() {
+        var num = form.getAttribute("data-wa");
+        if (!num) return false;
+        var msg = "Olá! Enviei uma solicitação pelo site.\n\n" +
+          "Nome: " + v("nome") + "\nTelefone: " + v("telefone") + "\nE-mail: " + v("email") +
+          "\nÁrea: " + v("area") + (v("mensagem") ? "\nMensagem: " + v("mensagem") : "");
+        var url = "https://wa.me/" + num + "?text=" + encodeURIComponent(msg);
+        var waBtn = $(".form-success .btn");
+        if (waBtn) waBtn.href = url;
+        try { window.open(url, "_blank", "noopener"); } catch (err) {}
+        return true;
+      }
+      var done = false;
+      var timer = setTimeout(function () { if (!done) { done = true; showThanks(sendWhatsApp()); } }, 8000);
       fetch(form.getAttribute("data-ajax"), { method: "POST", headers: { Accept: "application/json" }, body: data })
         .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
         .then(function (res) {
           if (!res.ok || String(res.j.success) === "false") throw new Error(res.j.message || "Falha no envio");
-          form.hidden = true;
-          var succ = $(".form-success");
-          if (succ) { succ.classList.add("is-visible"); succ.setAttribute("tabindex", "-1"); succ.focus(); }
-          if (window.gtag) window.gtag("event", "generate_lead", { form: "contato" });
+          if (done) return; done = true; clearTimeout(timer);
+          showThanks(false);
         })
         .catch(function () {
-          // Se o envio via AJAX falhar, tenta o envio tradicional
-          status.className = "form-status is-error";
-          status.textContent = "Não foi possível enviar agora. Tentando novamente…";
-          btn.innerHTML = label; btn.removeAttribute("aria-busy");
-          setTimeout(function () { form.submit(); }, 900);
-        });
+          // Se o e-mail não puder ser enviado, encaminha pelo WhatsApp para não perder o contato
+          if (done) return; done = true; clearTimeout(timer);
+          showThanks(sendWhatsApp());
+        })
+        .then(function () { btn.innerHTML = label; btn.removeAttribute("aria-busy"); });
     });
     // Pré-seleciona a área vinda da URL (?area=trabalhista)
     var area = new URLSearchParams(location.search).get("area");
