@@ -18,9 +18,9 @@ SITE = {
     "phone_display": "(51) 99522-5270",
     "phone_e164": "+5551995225270",
     "whatsapp": "5551995225270",
-    "email": "atendimento.ribeiroflores.adv@gmail.com",
+    "email": "josueribeiro.advo@gmail.com",
     # E-mail que recebe o formulário (FormSubmit).
-    "form_email": "atendimento.ribeiroflores.adv@gmail.com",
+    "form_email": "josueribeiro.advo@gmail.com",
     "hours_display": "Segunda a sexta, das 8h às 19h",
     "hours_short": "Seg. a sex., 8h às 19h",
     "city": "Canoas",
