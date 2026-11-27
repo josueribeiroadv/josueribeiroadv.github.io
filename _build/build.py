@@ -87,7 +87,7 @@ def org_ld():
         "logo": SITE["url"] + "/assets/img/opt/icon-512.png",
         "image": SITE["url"] + "/assets/img/opt/og-default.jpg",
         "description": "Escritório de advocacia com atuação Trabalhista, Previdenciária, Cível, do Consumidor e "
-                       "Empresarial. Atendimento online em todo o Brasil.",
+                       "Bancária. Atendimento online em todo o Brasil.",
         "telephone": SITE["phone_e164"],
         "email": SITE["email"],
         "priceRange": "Consulte",
@@ -165,7 +165,7 @@ def main():
     render("home.html", "index.html", {
         "title": "Josué Ribeiro Advocacia | Advogados Online em Todo o Brasil",
         "description": "Advocacia estratégica nas áreas Trabalhista, Previdenciária, Cível, do Consumidor e "
-                       "Empresarial. Atendimento direto com os advogados, online em todo o Brasil.",
+                       "Bancária. Atendimento direto com os advogados, online em todo o Brasil.",
         "section": "home",
         "jsonld": [org_ld(), {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"],
                               "url": SITE["url"] + "/", "inLanguage": "pt-BR", "publisher": {"@id": ORG_ID}}],
@@ -203,7 +203,7 @@ def main():
     # ------------- áreas
     render("areas.html", "areas/index.html", {
         "title": "Áreas de Atuação | Josué Ribeiro Advocacia",
-        "description": "Direito Trabalhista, Previdenciário, do Consumidor, Civil e Empresarial. Conheça as áreas de "
+        "description": "Direito Trabalhista, Previdenciário, do Consumidor, Civil e Bancário. Conheça as áreas de "
                        "atuação da Josué Ribeiro Advocacia, com atendimento online em todo o Brasil.",
         "section": "areas",
         "jsonld": [breadcrumb_ld([("Início", "/"), ("Áreas de atuação", "/areas/")])],
@@ -229,7 +229,7 @@ def main():
     # ------------- artigos
     render("blog.html", "artigos/index.html", {
         "title": "Artigos Jurídicos | Josué Ribeiro Advocacia",
-        "description": "Artigos sobre direitos trabalhistas, INSS, direito do consumidor, contratos e empresas, "
+        "description": "Artigos sobre direitos trabalhistas, INSS, direito do consumidor, contratos e direito bancário, "
                        "escritos em linguagem clara pela Josué Ribeiro Advocacia.",
         "section": "artigos",
         "jsonld": [breadcrumb_ld([("Início", "/"), ("Artigos", "/artigos/")]),
@@ -313,7 +313,7 @@ def main():
         "direito-previdenciario.html": "areas/direito-previdenciario/",
         "direito-consumidor.html": "areas/direito-do-consumidor/",
         "direito-civil.html": "areas/direito-civil/",
-        "direito-empresarial.html": "areas/direito-empresarial/",
+        "direito-empresarial.html": "areas/direito-bancario/",
     }
     for a in C.ARTICLES:
         if a.get("old"):
@@ -327,6 +327,25 @@ def main():
             f"<meta http-equiv=\"refresh\" content=\"0; url={new}\">"
             f"<script>location.replace(\"{new}\"+location.search+location.hash)</script></head>"
             f"<body><p>Esta página mudou de endereço: <a href=\"{new}\">{html.escape(target)}</a></p></body></html>\n",
+            encoding="utf-8")
+
+    # ------------- páginas removidas (redireciona com URL absoluta)
+    removed = {
+        "areas/direito-empresarial/index.html": "areas/direito-bancario/",
+        "artigos/como-proteger-juridicamente-sua-empresa/index.html": "artigos/",
+        "artigos/acordo-de-socios-por-que-formalizar/index.html": "artigos/",
+        "artigo-protecao-juridica-empresa.html": "artigos/",
+    }
+    for old, new in removed.items():
+        target = SITE["url"] + "/" + new
+        (ROOT / old).parent.mkdir(parents=True, exist_ok=True)
+        (ROOT / old).write_text(
+            "<!DOCTYPE html><html lang=\"pt-BR\"><head><meta charset=\"utf-8\">"
+            f"<title>Redirecionando…</title><link rel=\"canonical\" href=\"{target}\">"
+            "<meta name=\"robots\" content=\"noindex\">"
+            f"<meta http-equiv=\"refresh\" content=\"0; url={target}\">"
+            f"<script>location.replace(\"{target}\")</script></head>"
+            f"<body><p>Esta página mudou de endereço: <a href=\"{target}\">{html.escape(target)}</a></p></body></html>\n",
             encoding="utf-8")
 
     # ------------- sitemap / robots / manifest

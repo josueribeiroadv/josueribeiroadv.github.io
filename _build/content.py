@@ -69,7 +69,7 @@ PARTNERS = [
         ],
         "education": [],   # ex.: ["Bacharel em Direito — Universidade X (2015)", "Pós-graduação em ..."]
         "experience": [],  # ex.: ["Advocacia trabalhista desde 2016", ...]
-        "areas": ["civil", "trabalhista"],
+        "areas": ["bancario", "trabalhista", "civil"],
         "highlights": [
             ("Estratégia", "Análise individual de cada caso para definir o caminho jurídico mais adequado."),
             ("Tecnologia", "Atendimento 100% digital, com acompanhamento organizado e ágil."),
@@ -314,53 +314,55 @@ AREAS = [
         "cta": "Precisa de orientação jurídica?",
     },
     {
-        "key": "empresarial",
-        "slug": "direito-empresarial",
-        "name": "Direito Empresarial",
-        "short": "Empresarial",
+        "key": "bancario",
+        "slug": "direito-bancario",
+        "name": "Direito Bancário",
+        "short": "Bancário",
         "icon": "building",
-        "cover": "empresarial",
-        "seo_title": "Advogado Empresarial Online | Assessoria para Empresas",
-        "description": "Assessoria jurídica empresarial online: contratos, consultoria trabalhista preventiva, "
-                       "organização societária, recuperação de crédito e LGPD para empresas de todo o Brasil.",
-        "card": "Assessoria preventiva para empresas: contratos, questões societárias, crédito e LGPD.",
-        "lead": "Assessoria jurídica preventiva e estratégica para empresas que querem crescer com segurança.",
+        "cover": "bancario",
+        "seo_title": "Advogado Bancário Online | Empréstimos, Dívidas e Golpes",
+        "description": "Advogado de direito bancário online: revisão de juros em empréstimos e financiamentos, "
+                       "superendividamento, consignado indevido e golpes bancários. Atendimento em todo o Brasil.",
+        "card": "Juros abusivos, ações revisionais, superendividamento, consignado indevido e golpes bancários.",
+        "lead": "Defesa do cliente bancário diante de juros abusivos, dívidas impagáveis e fraudes.",
         "intro": [
-            "Empresas de todos os portes enfrentam riscos jurídicos no dia a dia: um contrato mal redigido, uma "
-            "contratação feita sem os cuidados necessários, um cliente que não paga.",
-            "A Josué Ribeiro Advocacia assessora empresas na prevenção e na solução de conflitos. Nosso foco é "
-            "reduzir riscos antes que eles se transformem em prejuízo, para que você se concentre no crescimento "
-            "do negócio.",
+            "Empréstimos, financiamentos, cartões de crédito e consignados fazem parte da vida financeira de "
+            "muitas pessoas. Quando os juros fogem da média, surgem descontos que você não reconhece ou a dívida "
+            "cresce a ponto de comprometer o básico, é importante saber que existem regras para proteger o cliente.",
+            "A Josué Ribeiro Advocacia analisa contratos, extratos e o histórico da dívida para identificar "
+            "cobranças abusivas, fraudes e alternativas de negociação, buscando a solução mais adequada, seja por "
+            "acordo, seja na Justiça.",
         ],
         "situations": [
-            ("Contratos empresariais", "Elaboração, revisão e negociação de contratos com clientes, fornecedores e parceiros."),
-            ("Consultoria trabalhista preventiva", "Contratações, jornada, rotinas de RH, desligamentos e defesa em reclamações."),
-            ("Organização societária", "Constituição de empresas, contrato social, acordo de sócios e alterações."),
-            ("Recuperação de crédito", "Notificações, acordos e medidas judiciais contra inadimplentes."),
-            ("Proteção de dados (LGPD)", "Adequação de documentos e rotinas à Lei Geral de Proteção de Dados."),
-            ("Relações de consumo", "Direitos e deveres perante o CDC e defesa em reclamações de clientes."),
+            ("Ação revisional", "Revisão de juros e encargos em empréstimos, financiamentos de veículos e cartões."),
+            ("Superendividamento", "Repactuação das dívidas preservando o mínimo existencial, conforme a Lei 14.181/2021."),
+            ("Consignado indevido", "Descontos em aposentadoria, pensão ou salário de empréstimos não contratados."),
+            ("Golpes e fraudes", "Pix, falsa central, boleto falso e transações não reconhecidas."),
+            ("Cartão de crédito", "Juros do rotativo, tarifas e cobranças não reconhecidas na fatura."),
+            ("Busca e apreensão", "Defesa em atrasos de financiamento de veículo com alienação fiduciária."),
         ],
         "how": [
-            ("Diagnóstico", "Conhecemos a operação da empresa e identificamos os principais riscos."),
-            ("Plano de ação", "Priorizamos o que precisa ser ajustado: contratos, rotinas e documentos."),
-            ("Implementação", "Elaboramos os documentos e orientamos a equipe."),
-            ("Acompanhamento", "Atendimento pontual ou assessoria mensal, com contato direto com os advogados."),
+            ("Análise", "Avaliamos contratos, extratos, faturas e comprovantes para entender a dívida."),
+            ("Cálculo", "Comparamos juros e encargos cobrados com a média de mercado e as regras aplicáveis."),
+            ("Estratégia", "Definimos o caminho: negociação, reclamação administrativa ou ação judicial."),
+            ("Acompanhamento", "Contato direto com o advogado e atualizações claras em cada etapa."),
         ],
         "faq": [
-            ("Empresa pequena precisa de assessoria jurídica?",
-             "Sim. Pequenas empresas costumam ser as mais afetadas por um contrato mal feito ou por uma ação "
-             "trabalhista. A prevenção custa bem menos do que resolver o problema depois."),
-            ("Qual a diferença entre assessoria mensal e atendimento pontual?",
-             "No atendimento pontual, cuidamos de uma demanda específica, como um contrato ou uma cobrança. Na "
-             "assessoria mensal, acompanhamos a empresa de forma contínua, com orientação sempre que surgir uma dúvida."),
-            ("Atendem empresas de outros estados?",
-             "Sim. Todo o atendimento é online, com reuniões por vídeo e troca de documentos digital, para empresas "
-             "de todo o Brasil."),
-            ("Minha empresa precisa se adequar à LGPD?",
-             "Toda empresa que trata dados pessoais de clientes, funcionários ou fornecedores está sujeita à LGPD. "
-             "A adequação envolve revisar documentos, rotinas e a forma como os dados são coletados e guardados."),
+            ("Todo juro alto é abusivo?",
+             "Não. Os bancos não têm um teto fixo de juros na maioria dos contratos. A abusividade costuma ser "
+             "avaliada comparando a taxa cobrada com a média de mercado divulgada pelo Banco Central para aquele "
+             "tipo de operação, além de outros encargos do contrato."),
+            ("Posso parar de pagar enquanto discuto a dívida?",
+             "Em regra, não é recomendável parar de pagar sem orientação. Deixar de pagar pode gerar negativação, "
+             "multa e, em financiamentos com garantia, até a busca e apreensão do bem. Cada caso precisa ser avaliado."),
+            ("Caí em um golpe. O banco tem responsabilidade?",
+             "Depende das circunstâncias. Os bancos respondem por falhas de segurança em seus serviços, mas a análise "
+             "considera como a fraude aconteceu. Agir rápido, registrando contestação no banco e boletim de "
+             "ocorrência, aumenta as chances de recuperação."),
+            ("O atendimento é só para quem mora no RS?",
+             "Não. O atendimento é online, com reuniões por vídeo e envio digital de documentos, para todo o Brasil."),
         ],
-        "cta": "Vamos conversar sobre a sua empresa?",
+        "cta": "Vamos analisar o seu contrato ou a sua dívida?",
     },
 ]
 AREA_BY_KEY = {a["key"]: a for a in AREAS}
@@ -370,6 +372,60 @@ AREA_BY_KEY = {a["key"]: a for a in AREAS}
 # O corpo de cada artigo fica em _build/articles/<slug>.html
 # ======================================================================
 ARTICLES = [
+    {
+        "slug": "juros-abusivos-quando-cabe-acao-revisional",
+        "body": "juros-abusivos-revisional",
+        "title": "Juros abusivos: quando cabe ação revisional?",
+        "excerpt": "Entenda quando os juros de empréstimos, financiamentos e cartões podem ser revistos e quais cuidados tomar antes de agir.",
+        "category": "bancario",
+        "date": "2026-11-27",
+        "related": ["superendividamento-como-renegociar-dividas", "atrasei-o-financiamento-do-carro-o-que-pode-acontecer"],
+    },
+    {
+        "slug": "superendividamento-como-renegociar-dividas",
+        "body": "superendividamento",
+        "title": "Superendividamento: como renegociar dívidas sem comprometer o básico",
+        "excerpt": "Conheça a Lei do Superendividamento, a repactuação com todos os credores e a proteção do mínimo existencial.",
+        "category": "bancario",
+        "date": "2026-11-27",
+        "related": ["juros-abusivos-quando-cabe-acao-revisional", "juros-do-cartao-de-credito-o-que-mudou-no-rotativo"],
+    },
+    {
+        "slug": "emprestimo-consignado-que-voce-nao-contratou",
+        "body": "consignado-nao-autorizado",
+        "title": "Empréstimo consignado que você não contratou: o que fazer?",
+        "excerpt": "Descontos indevidos na aposentadoria, pensão ou salário: como identificar, contestar e buscar a devolução dos valores.",
+        "category": "bancario",
+        "date": "2026-11-27",
+        "related": ["cai-em-um-golpe-do-pix-o-banco-tem-que-devolver", "superendividamento-como-renegociar-dividas"],
+    },
+    {
+        "slug": "cai-em-um-golpe-do-pix-o-banco-tem-que-devolver",
+        "body": "golpe-pix-banco",
+        "title": "Caí em um golpe do Pix. O banco tem que devolver?",
+        "excerpt": "O que fazer nas primeiras horas após um golpe, como funciona o MED do Pix e quando o banco pode ser responsabilizado.",
+        "category": "bancario",
+        "date": "2026-11-27",
+        "related": ["emprestimo-consignado-que-voce-nao-contratou", "juros-do-cartao-de-credito-o-que-mudou-no-rotativo"],
+    },
+    {
+        "slug": "juros-do-cartao-de-credito-o-que-mudou-no-rotativo",
+        "body": "cartao-rotativo",
+        "title": "Juros do cartão de crédito: o que mudou no rotativo?",
+        "excerpt": "O limite de juros do rotativo desde 2024, o parcelamento da fatura e as cobranças que podem ser contestadas.",
+        "category": "bancario",
+        "date": "2026-11-27",
+        "related": ["superendividamento-como-renegociar-dividas", "juros-abusivos-quando-cabe-acao-revisional"],
+    },
+    {
+        "slug": "atrasei-o-financiamento-do-carro-o-que-pode-acontecer",
+        "body": "financiamento-veiculo-atraso",
+        "title": "Atrasei o financiamento do carro. O que pode acontecer?",
+        "excerpt": "Como funciona a busca e apreensão na alienação fiduciária, os prazos para pagamento e como se proteger.",
+        "category": "bancario",
+        "date": "2026-11-27",
+        "related": ["juros-abusivos-quando-cabe-acao-revisional", "superendividamento-como-renegociar-dividas"],
+    },
     {
         "slug": "horas-extras-como-saber-se-tenho-valores-a-receber",
         "body": "horas-extras",
@@ -434,15 +490,6 @@ ARTICLES = [
         "related": ["contratos-por-que-a-analise-juridica-e-importante", "quando-procurar-um-advogado"],
     },
     {
-        "slug": "acordo-de-socios-por-que-formalizar",
-        "body": "acordo-de-socios",
-        "title": "Acordo de sócios: por que formalizar?",
-        "excerpt": "Como o acordo de sócios previne conflitos sobre saída, lucros e decisões e protege a continuidade da empresa.",
-        "category": "empresarial",
-        "date": "2026-11-27",
-        "related": ["como-proteger-juridicamente-sua-empresa", "contratos-por-que-a-analise-juridica-e-importante"],
-    },
-    {
         "slug": "fui-demitido-quais-sao-meus-direitos",
         "body": "demissao-direitos",
         "old": "artigo-demissao-direitos.html",
@@ -480,17 +527,7 @@ ARTICLES = [
         "excerpt": "Entenda como uma análise preventiva pode evitar problemas futuros e proteger seus direitos.",
         "category": "civil",
         "date": "2026-09-23",
-        "related": ["como-proteger-juridicamente-sua-empresa", "cobranca-indevida-gera-indenizacao"],
-    },
-    {
-        "slug": "como-proteger-juridicamente-sua-empresa",
-        "body": "protecao-juridica-empresa",
-        "old": "artigo-protecao-juridica-empresa.html",
-        "title": "Como proteger juridicamente sua empresa?",
-        "excerpt": "A assessoria jurídica preventiva auxilia empresas na redução de riscos e na tomada de decisões mais seguras.",
-        "category": "empresarial",
-        "date": "2026-09-23",
-        "related": ["contratos-por-que-a-analise-juridica-e-importante", "fui-demitido-quais-sao-meus-direitos"],
+        "related": ["juros-abusivos-quando-cabe-acao-revisional", "cobranca-indevida-gera-indenizacao"],
     },
     {
         "slug": "quando-procurar-um-advogado",
@@ -512,7 +549,7 @@ CATEGORIES = {
     "previdenciario": {"label": "Direito Previdenciário", "cover": "previdenciario"},
     "consumidor": {"label": "Direito do Consumidor", "cover": "consumidor"},
     "civil": {"label": "Direito Civil", "cover": "civil"},
-    "empresarial": {"label": "Direito Empresarial", "cover": "empresarial"},
+    "bancario": {"label": "Direito Bancário", "cover": "bancario"},
     "orientacao": {"label": "Orientação Jurídica", "cover": "advocacia"},
 }
 

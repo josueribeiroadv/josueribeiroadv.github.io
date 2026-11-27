@@ -85,7 +85,7 @@ CROPS = {
     "previdenciario": (1000, 540, 1402, 900), # livros
     "consumidor": (700, 120, 920, 520),       # balança
     "civil": (760, 120, 1180, 900),           # estátua
-    "empresarial": (0, 600, 560, 900),        # livros antigos
+    "bancario": (0, 600, 560, 900),           # livros antigos
     "advocacia": (0, 0, 1402, 1122),          # composição completa
 }
 
