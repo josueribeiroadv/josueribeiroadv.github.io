@@ -30,6 +30,8 @@ SITE = {
     "instagram": "",
     "linkedin": "",
     "facebook": "",
+    # Link "Avaliar no Google" do Perfil da Empresa
+    "google_review": "https://g.page/r/CfDErI0pDZUdEBM/review",
     # Google Analytics 4: ex. "G-XXXXXXXXXX". Vazio = desativado (sem cookies).
     "ga_id": "",
     # Google Search Console: valor do content da meta tag de verificação. Vazio = não inclui.

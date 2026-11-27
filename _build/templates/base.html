@@ -105,6 +105,7 @@
           {% for p in ig %}<li><a href="https://www.instagram.com/{{ p.instagram }}/" target="_blank" rel="noopener" aria-label="Instagram de {{ p.name }}">{{ m.icon('instagram') }}<span>@{{ p.instagram }}</span></a></li>{% endfor %}
         </ul>
         {% endif %}
+        {% if site.google_review %}<p style="margin-top:16px"><a class="link" href="{{ site.google_review }}" target="_blank" rel="noopener">Avalie no Google {{ m.icon('arrow') }}</a></p>{% endif %}
         {% if site.instagram or site.linkedin or site.facebook %}
         <div class="social" style="margin-top:20px">
           {% if site.instagram %}<a href="{{ site.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{{ m.icon('instagram') }}</a>{% endif %}
