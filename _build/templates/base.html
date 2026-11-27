@@ -42,7 +42,7 @@
   <div class="container">
     <a class="brand" href="{{ url('/') }}" aria-label="{{ site.name }} — página inicial">
       <img src="{{ asset('img/opt/crest-104.webp') }}" alt="" width="88" height="104">
-      <span class="brand-text"><span class="brand-name">Ribeiro <em>&amp;</em> Flores</span><span class="brand-sub">ADVOCACIA</span></span>
+      <span class="brand-text"><span class="brand-name">Josué Ribeiro</span><span class="brand-sub">ADVOCACIA</span></span>
     </a>
     <nav class="nav" aria-label="Principal">
       <ul class="nav-list">
@@ -67,7 +67,7 @@
 
 <div class="mobile-nav" id="mobile-nav" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Menu">
   <div class="mobile-nav__top">
-    <a class="brand" href="{{ url('/') }}"><img src="{{ asset('img/opt/crest-104.webp') }}" alt="" width="88" height="104"><span class="brand-text"><span class="brand-name">Ribeiro <em>&amp;</em> Flores</span><span class="brand-sub">ADVOCACIA</span></span></a>
+    <a class="brand" href="{{ url('/') }}"><img src="{{ asset('img/opt/crest-104.webp') }}" alt="" width="88" height="104"><span class="brand-text"><span class="brand-name">Josué Ribeiro</span><span class="brand-sub">ADVOCACIA</span></span></a>
     <button class="menu-btn menu-close" type="button" aria-label="Fechar menu" style="display:inline-flex">{{ m.icon('close') }}</button>
   </div>
   <ul>
@@ -97,8 +97,14 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-about">
-        <a class="brand" href="{{ url('/') }}"><img src="{{ asset('img/opt/crest-104.webp') }}" alt="" width="88" height="104" loading="lazy"><span class="brand-text"><span class="brand-name">Ribeiro <em>&amp;</em> Flores</span><span class="brand-sub">ADVOCACIA</span></span></a>
-        <p>Advocacia estratégica para pessoas e empresas, com atendimento direto com os sócios e online em todo o Brasil.</p>
+        <a class="brand" href="{{ url('/') }}"><img src="{{ asset('img/opt/crest-104.webp') }}" alt="" width="88" height="104" loading="lazy"><span class="brand-text"><span class="brand-name">Josué Ribeiro</span><span class="brand-sub">ADVOCACIA</span></span></a>
+        <p>Advocacia estratégica para pessoas e empresas, com atendimento direto com os advogados e online em todo o Brasil.</p>
+        {% set ig = partners | selectattr('instagram') | list %}
+        {% if ig %}
+        <ul class="ig-list" style="margin-top:20px">
+          {% for p in ig %}<li><a href="https://www.instagram.com/{{ p.instagram }}/" target="_blank" rel="noopener" aria-label="Instagram de {{ p.name }}">{{ m.icon('instagram') }}<span>@{{ p.instagram }}</span></a></li>{% endfor %}
+        </ul>
+        {% endif %}
         {% if site.instagram or site.linkedin or site.facebook %}
         <div class="social" style="margin-top:20px">
           {% if site.instagram %}<a href="{{ site.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{{ m.icon('instagram') }}</a>{% endif %}
@@ -111,7 +117,7 @@
         <h2>Institucional</h2>
         <ul>
           <li><a href="{{ url('/escritorio/') }}">O Escritório</a></li>
-          <li><a href="{{ url('/socios/') }}">Sócios</a></li>
+          <li><a href="{{ url('/socios/') }}">Advogados</a></li>
           <li><a href="{{ url('/artigos/') }}">Artigos</a></li>
           <li><a href="{{ url('/contato/') }}">Contato</a></li>
         </ul>

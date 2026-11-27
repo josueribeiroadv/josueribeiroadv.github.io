@@ -99,7 +99,7 @@ def terms(site):
              "que regulamentam a publicidade na advocacia. Nenhum conteúdo deve ser interpretado como promessa de resultado, "
              "uma vez que cada caso depende de suas circunstâncias e da decisão das autoridades competentes.</p>"),
             ("propriedade", "5. Propriedade intelectual",
-             "<p>Textos, marca, brasão, imagens e layout deste site pertencem à Ribeiro &amp; Flores Advocacia ou são utilizados "
+             "<p>Textos, marca, brasão, imagens e layout deste site pertencem à Josué Ribeiro Advocacia ou são utilizados "
              "com autorização. É permitido compartilhar links para os artigos; a reprodução total ou parcial do conteúdo depende "
              "de autorização prévia e da indicação da fonte.</p>"),
             ("links", "6. Links externos",

@@ -136,7 +136,7 @@ def make_cover(key, eyebrow, title, size, path, fmt="WEBP", q=82):
         y += lh_t
     d.rectangle((inner, h - inner - round(h * .045), inner + round(w * .05), h - inner - round(h * .045) + max(1, w // 600)), fill=(176, 141, 87, 255))
     fm = font("inter-500.ttf", max(10, round(w * .0135)))
-    d.text((inner + round(w * .065), h - inner - round(h * .045) - round(w * .009)), "RIBEIRO & FLORES ADVOCACIA", font=fm, fill=(190, 184, 172, 255))
+    d.text((inner + round(w * .065), h - inner - round(h * .045) - round(w * .009)), "JOSUÉ RIBEIRO ADVOCACIA", font=fm, fill=(190, 184, 172, 255))
     out = base.convert("RGB")
     if fmt == "WEBP":
         out.save(path, "WEBP", quality=q, method=6)
@@ -187,7 +187,7 @@ for w in (720, 420):
     webp(_j, "justice", w, q=78)
 
 # ---------------------------------------------------------------- logo / favicons
-logo = Image.open(SRC / "logo-rf.png").convert("RGBA")
+logo = Image.open(SRC / "logo-jr.png").convert("RGBA")
 # remove o fundo branco/cinza claro em volta do brasão
 px = logo.load()
 for y in range(logo.height):
@@ -226,7 +226,7 @@ ico = Image.open(OUT / "favicon-48.png")
 ico.save(ROOT / "favicon.ico", sizes=[(16, 16), (32, 32), (48, 48)])
 
 # ---------------------------------------------------------------- OG padrão
-make_cover(None, "Advocacia · Atendimento em todo o Brasil", "Ribeiro & Flores Advocacia", (1200, 630), OUT / "og-default.jpg", fmt="JPEG")
+make_cover(None, "Advocacia · Atendimento em todo o Brasil", "Josué Ribeiro Advocacia", (1200, 630), OUT / "og-default.jpg", fmt="JPEG")
 
 # ---------------------------------------------------------------- capas (chamadas pelo build)
 if __name__ == "__main__":

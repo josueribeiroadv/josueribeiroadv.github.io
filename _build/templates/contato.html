@@ -23,6 +23,12 @@
           <li><span class="feature__icon">{{ m.icon('clock') }}</span><div><small>Horário de atendimento</small><strong>{{ site.hours_display }}</strong></div></li>
           <li><span class="feature__icon">{{ m.icon(site.address and 'pin' or 'globe') }}</span><div><small>{{ 'Endereço' if site.address else 'Atendimento' }}</small><strong>{{ site.address or (site.service_area ~ ', 100% online') }}</strong></div></li>
         </ul>
+        {% set ig = partners | selectattr('instagram') | list %}
+        {% if ig %}
+        <ul class="ig-list">
+          {% for p in ig %}<li><a href="https://www.instagram.com/{{ p.instagram }}/" target="_blank" rel="noopener" aria-label="Instagram de {{ p.name }}">{{ m.icon('instagram') }}<span>@{{ p.instagram }}</span></a></li>{% endfor %}
+        </ul>
+        {% endif %}
         {% if site.instagram or site.linkedin or site.facebook %}
         <div class="social">
           {% if site.instagram %}<a href="{{ site.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{{ m.icon('instagram') }}</a>{% endif %}
@@ -38,7 +44,7 @@
           <form id="form-contato" action="https://formsubmit.co/{{ site.form_email }}" data-ajax="https://formsubmit.co/ajax/{{ site.form_email }}" method="POST" novalidate>
             <h2 class="h3">Solicite um atendimento</h2>
             <p class="muted" style="font-size:15.5px;margin-bottom:28px">Preencha os dados abaixo. Nossa equipe retornará o mais breve possível.</p>
-            <input type="hidden" name="_subject" value="Novo atendimento pelo site Ribeiro & Flores">
+            <input type="hidden" name="_subject" value="Novo atendimento pelo site Josué Ribeiro Advocacia">
             <input type="hidden" name="_template" value="table">
             <input type="hidden" name="_captcha" value="false">
             <input type="hidden" name="_next" value="{{ site.url }}/obrigado/">

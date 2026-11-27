@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Conteúdo do site Ribeiro & Flores Advocacia.
+"""Conteúdo do site Josué Ribeiro Advocacia.
 
 Edite aqui textos, dados de contato, sócios, áreas e artigos.
 Depois rode:  python3 _build/build.py
@@ -10,11 +10,11 @@ from urllib.parse import quote
 # CONFIGURAÇÃO GERAL
 # ======================================================================
 SITE = {
-    "name": "Ribeiro & Flores Advocacia",
-    "short": "Ribeiro & Flores",
+    "name": "Josué Ribeiro Advocacia",
+    "short": "Josué Ribeiro",
     # Endereço público do site, SEM barra no final.
     # Quando o domínio próprio estiver ativo, troque por "https://ribeiroeflores.adv.br"
-    "url": "https://jr-ribeiro-e-flores.github.io/JR-Ribeiro-Flores",
+    "url": "https://josueribeiroadv.github.io",
     "phone_display": "(51) 99522-5270",
     "phone_e164": "+5551995225270",
     "whatsapp": "5551995225270",
@@ -33,13 +33,13 @@ SITE = {
     # Google Analytics 4: ex. "G-XXXXXXXXXX". Vazio = desativado (sem cookies).
     "ga_id": "",
     # Google Search Console: valor do content da meta tag de verificação. Vazio = não inclui.
-    "gsc_verification": "",
+    "gsc_verification": "AACEW_XgDkBVcYa0MQdCThOngnohAUZVlZtEPJIdQTA",
     # Mapa: deixe vazio enquanto o atendimento for 100% online.
     "map_embed": "",
     "address": "",
 }
 
-WA_DEFAULT = "Olá! Vim pelo site da Ribeiro & Flores Advocacia e gostaria de agendar um atendimento."
+WA_DEFAULT = "Olá! Vim pelo site da Josué Ribeiro Advocacia e gostaria de agendar um atendimento."
 
 
 def wa(msg=WA_DEFAULT):
@@ -54,11 +54,11 @@ PARTNERS = [
     {
         "key": "josue-ribeiro",
         "name": "Josué Ribeiro",
-        "role": "Advogado · Sócio fundador",
-        "oab": "",  # ex.: "OAB/RS 000.000"
-        "instagram": "josue_vrsilva",
+        "role": "Advogado · Fundador",
+        "oab": "OAB/RS 143.309",
+        "instagram": "josue_ribeiro.adv",
         "photo": "josue",
-        "summary": "Advogado fundador da Ribeiro & Flores Advocacia, com atuação pautada na estratégia jurídica, "
+        "summary": "Advogado fundador do escritório, com atuação pautada na estratégia jurídica, "
                    "na análise técnica e na construção de soluções personalizadas para cada cliente.",
         "bio": [
             "Josué Ribeiro conduz pessoalmente os casos do escritório, do primeiro contato à conclusão. "
@@ -79,11 +79,11 @@ PARTNERS = [
     {
         "key": "renata-flores",
         "name": "Renata Flores",
-        "role": "Advogada · Sócia fundadora",
-        "oab": "",
+        "role": "Advogada",
+        "oab": "OAB/RS 135.554",
         "instagram": "renata.floresb",
         "photo": "renata",
-        "summary": "Advogada sócia fundadora da Ribeiro & Flores Advocacia, com atuação humanizada, ética e "
+        "summary": "Advogada que atua em conjunto com Josué Ribeiro, com atuação humanizada, ética e "
                    "comprometida com os objetivos de cada cliente.",
         "bio": [
             "Renata Flores atua na construção de uma advocacia próxima, em que o cliente entende o que está "
@@ -115,14 +115,14 @@ AREAS = [
         "cover": "trabalhista",
         "seo_title": "Advogado Trabalhista Online",
         "description": "Advogado trabalhista online: rescisão, horas extras, insalubridade, acidente de trabalho e "
-                       "verbas rescisórias. Atendimento em todo o Brasil com a Ribeiro & Flores Advocacia.",
+                       "verbas rescisórias. Atendimento em todo o Brasil com a Josué Ribeiro Advocacia.",
         "card": "Defesa de trabalhadores e empresas em rescisões, horas extras, adicionais e acidentes de trabalho.",
         "lead": "Defesa estratégica dos direitos de trabalhadores e empresas, com análise personalizada de cada situação.",
         "intro": [
             "As relações de trabalho envolvem direitos e deveres que precisam ser respeitados dos dois lados. "
             "Quando algo sai do combinado, como verbas não pagas, jornada excessiva ou uma demissão mal conduzida, "
             "é importante entender exatamente o que a lei garante.",
-            "A Ribeiro & Flores Advocacia analisa contratos, documentos e a rotina de trabalho para identificar "
+            "A Josué Ribeiro Advocacia analisa contratos, documentos e a rotina de trabalho para identificar "
             "os direitos envolvidos e construir a solução mais adequada, seja por acordo, seja na Justiça do Trabalho.",
         ],
         "situations": [
@@ -175,7 +175,7 @@ AREAS = [
             "A aposentadoria e os benefícios previdenciários representam conquistas importantes e, muitas vezes, "
             "a principal fonte de renda de uma família. Um erro no pedido ou no cálculo pode significar anos de "
             "prejuízo.",
-            "A Ribeiro & Flores Advocacia analisa o histórico contributivo, os documentos e as regras aplicáveis "
+            "A Josué Ribeiro Advocacia analisa o histórico contributivo, os documentos e as regras aplicáveis "
             "para buscar o melhor benefício possível, no INSS ou na Justiça Federal.",
         ],
         "situations": [
@@ -228,7 +228,7 @@ AREAS = [
         "intro": [
             "As relações de consumo fazem parte do dia a dia de todos. Ainda assim, cobranças indevidas, contratos "
             "desproporcionais, falhas em serviços e fraudes causam prejuízos e muita dor de cabeça.",
-            "A Ribeiro & Flores Advocacia atua para restabelecer o equilíbrio nessas relações, com base no Código "
+            "A Josué Ribeiro Advocacia atua para restabelecer o equilíbrio nessas relações, com base no Código "
             "de Defesa do Consumidor, buscando a devolução de valores e a reparação dos danos sofridos.",
         ],
         "situations": [
@@ -280,7 +280,7 @@ AREAS = [
         "intro": [
             "O Direito Civil está presente nas principais relações da vida cotidiana: um contrato de aluguel, a "
             "compra de um imóvel, um acidente de trânsito, uma dívida que não foi paga.",
-            "A Ribeiro & Flores Advocacia atua na prevenção e na solução desses conflitos, priorizando caminhos "
+            "A Josué Ribeiro Advocacia atua na prevenção e na solução desses conflitos, priorizando caminhos "
             "eficientes, como a negociação e o acordo, sem abrir mão da firmeza quando a via judicial é necessária.",
         ],
         "situations": [
@@ -328,7 +328,7 @@ AREAS = [
         "intro": [
             "Empresas de todos os portes enfrentam riscos jurídicos no dia a dia: um contrato mal redigido, uma "
             "contratação feita sem os cuidados necessários, um cliente que não paga.",
-            "A Ribeiro & Flores Advocacia assessora empresas na prevenção e na solução de conflitos. Nosso foco é "
+            "A Josué Ribeiro Advocacia assessora empresas na prevenção e na solução de conflitos. Nosso foco é "
             "reduzir riscos antes que eles se transformem em prejuízo, para que você se concentre no crescimento "
             "do negócio.",
         ],
@@ -344,7 +344,7 @@ AREAS = [
             ("Diagnóstico", "Conhecemos a operação da empresa e identificamos os principais riscos."),
             ("Plano de ação", "Priorizamos o que precisa ser ajustado: contratos, rotinas e documentos."),
             ("Implementação", "Elaboramos os documentos e orientamos a equipe."),
-            ("Acompanhamento", "Atendimento pontual ou assessoria mensal, com contato direto com os sócios."),
+            ("Acompanhamento", "Atendimento pontual ou assessoria mensal, com contato direto com os advogados."),
         ],
         "faq": [
             ("Empresa pequena precisa de assessoria jurídica?",
@@ -370,6 +370,78 @@ AREA_BY_KEY = {a["key"]: a for a in AREAS}
 # O corpo de cada artigo fica em _build/articles/<slug>.html
 # ======================================================================
 ARTICLES = [
+    {
+        "slug": "horas-extras-como-saber-se-tenho-valores-a-receber",
+        "body": "horas-extras",
+        "title": "Horas extras: como saber se tenho valores a receber?",
+        "excerpt": "Entenda o que conta como hora extra, como funciona o banco de horas e quais provas ajudam a comprovar a jornada.",
+        "category": "trabalhista",
+        "date": "2026-11-27",
+        "related": ["pedido-de-demissao-ou-acordo-qual-a-diferenca", "fui-demitido-quais-sao-meus-direitos"],
+    },
+    {
+        "slug": "pedido-de-demissao-ou-acordo-qual-a-diferenca",
+        "body": "pedido-demissao-acordo",
+        "title": "Pedido de demissão ou acordo: qual a diferença?",
+        "excerpt": "Compare os direitos no pedido de demissão, no acordo com a empresa e na rescisão indireta antes de deixar o emprego.",
+        "category": "trabalhista",
+        "date": "2026-11-27",
+        "related": ["fui-demitido-quais-sao-meus-direitos", "horas-extras-como-saber-se-tenho-valores-a-receber"],
+    },
+    {
+        "slug": "auxilio-doenca-quem-tem-direito",
+        "body": "auxilio-doenca",
+        "title": "Auxílio-doença: quem tem direito e como pedir?",
+        "excerpt": "Requisitos do benefício por incapacidade temporária, documentos médicos importantes e o que fazer se o INSS negar.",
+        "category": "previdenciario",
+        "date": "2026-11-27",
+        "related": ["inss-negou-meu-beneficio-o-que-fazer", "bpc-loas-quem-pode-receber"],
+    },
+    {
+        "slug": "bpc-loas-quem-pode-receber",
+        "body": "bpc-loas",
+        "title": "BPC/LOAS: quem pode receber o benefício?",
+        "excerpt": "Saiba quem tem direito ao benefício assistencial de um salário mínimo, como funciona o critério de renda e o CadÚnico.",
+        "category": "previdenciario",
+        "date": "2026-11-27",
+        "related": ["inss-negou-meu-beneficio-o-que-fazer", "auxilio-doenca-quem-tem-direito"],
+    },
+    {
+        "slug": "compras-online-arrependimento-troca-e-defeito",
+        "body": "compras-online",
+        "title": "Compras online: arrependimento, troca e produto com defeito",
+        "excerpt": "Conheça o prazo de 7 dias para desistir, o que fazer com produtos defeituosos e como agir quando a entrega não acontece.",
+        "category": "consumidor",
+        "date": "2026-11-27",
+        "related": ["cobranca-indevida-gera-indenizacao", "voo-atrasado-ou-cancelado-quais-sao-seus-direitos"],
+    },
+    {
+        "slug": "voo-atrasado-ou-cancelado-quais-sao-seus-direitos",
+        "body": "voo-atrasado-cancelado",
+        "title": "Voo atrasado ou cancelado: quais são seus direitos?",
+        "excerpt": "Assistência material, reacomodação, reembolso e quando pode haver indenização em atrasos e cancelamentos de voos.",
+        "category": "consumidor",
+        "date": "2026-11-27",
+        "related": ["compras-online-arrependimento-troca-e-defeito", "cobranca-indevida-gera-indenizacao"],
+    },
+    {
+        "slug": "inventario-em-cartorio-como-funciona",
+        "body": "inventario-cartorio",
+        "title": "Inventário em cartório: como funciona?",
+        "excerpt": "Quando o inventário pode ser feito em cartório, quais documentos são necessários e por que é importante observar os prazos.",
+        "category": "civil",
+        "date": "2026-11-27",
+        "related": ["contratos-por-que-a-analise-juridica-e-importante", "quando-procurar-um-advogado"],
+    },
+    {
+        "slug": "acordo-de-socios-por-que-formalizar",
+        "body": "acordo-de-socios",
+        "title": "Acordo de sócios: por que formalizar?",
+        "excerpt": "Como o acordo de sócios previne conflitos sobre saída, lucros e decisões e protege a continuidade da empresa.",
+        "category": "empresarial",
+        "date": "2026-11-27",
+        "related": ["como-proteger-juridicamente-sua-empresa", "contratos-por-que-a-analise-juridica-e-importante"],
+    },
     {
         "slug": "fui-demitido-quais-sao-meus-direitos",
         "body": "demissao-direitos",
@@ -433,7 +505,7 @@ ARTICLES = [
 ]
 
 # Autor padrão dos artigos (pode ser trocado por artigo com "author": "josue-ribeiro")
-DEFAULT_AUTHOR = {"name": "Equipe Ribeiro & Flores", "url": "/socios/"}
+DEFAULT_AUTHOR = {"name": "Equipe Josué Ribeiro Advocacia", "url": "/socios/"}
 
 CATEGORIES = {
     "trabalhista": {"label": "Direito Trabalhista", "cover": "trabalhista"},
@@ -450,4 +522,4 @@ for _a in ARTICLES:
     _a["cover"] = _c["cover"]
 
 for _ar in AREAS:
-    _ar["wa"] = wa(f"Olá! Vim pela página de {_ar['name']} do site da Ribeiro & Flores e gostaria de uma análise do meu caso.")
+    _ar["wa"] = wa(f"Olá! Vim pela página de {_ar['name']} do site da Josué Ribeiro Advocacia e gostaria de uma análise do meu caso.")

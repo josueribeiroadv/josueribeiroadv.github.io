@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Gerador estático do site Ribeiro & Flores Advocacia.
+"""Gerador estático do site Josué Ribeiro Advocacia.
 
 Uso:
     python3 _build/build.py            # gera as páginas
@@ -27,7 +27,7 @@ VERSION = time.strftime("%Y%m%d%H%M")
 MONTHS = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
           "setembro", "outubro", "novembro", "dezembro"]
 SITE = C.SITE
-BASE_PATH = urlparse(SITE["url"]).path.rstrip("/")  # "/JR-Ribeiro-Flores" ou ""
+BASE_PATH = urlparse(SITE["url"]).path.rstrip("/")  # "" na raiz do domínio
 
 env = Environment(loader=FileSystemLoader(str(HERE / "templates")), autoescape=select_autoescape(["html"]),
                   trim_blocks=True, lstrip_blocks=True)
@@ -52,14 +52,14 @@ def asset(p):
 
 env.globals.update(url=url, asset=asset, site=SITE, wa=C.wa, wa_default=C.wa(), version=VERSION,
                    areas=C.AREAS, area_by_key=C.AREA_BY_KEY, partners=C.PARTNERS, categories=C.CATEGORIES,
-                   wa_sent="Olá! Acabei de enviar uma mensagem pelo site da Ribeiro & Flores Advocacia.")
+                   wa_sent="Olá! Acabei de enviar uma mensagem pelo site da Josué Ribeiro Advocacia.")
 
 NAV = [
     {"key": "escritorio", "label": "Escritório", "href": "/escritorio/"},
     {"key": "areas", "label": "Áreas de atuação", "href": "/areas/",
      "children": [{"label": a["name"], "href": f"/areas/{a['slug']}/", "icon": a["icon"]} for a in C.AREAS]},
     {"key": "artigos", "label": "Artigos", "href": "/artigos/"},
-    {"key": "socios", "label": "Sócios", "href": "/socios/"},
+    {"key": "socios", "label": "Advogados", "href": "/socios/"},
     {"key": "contato", "label": "Contato", "href": "/contato/"},
 ]
 env.globals["nav"] = NAV
@@ -98,7 +98,7 @@ def org_ld():
                                        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
                                        "opens": "08:00", "closes": "19:00"}],
         "knowsAbout": [a["name"] for a in C.AREAS],
-        "founder": [{"@type": "Person", "name": p["name"]} for p in C.PARTNERS],
+        "founder": [dict({"@type": "Person", "name": p["name"]}, **({"sameAs": [f"https://www.instagram.com/{p['instagram']}/"]} if p.get("instagram") else {})) for p in C.PARTNERS],
         "contactPoint": {"@type": "ContactPoint", "telephone": SITE["phone_e164"], "contactType": "customer service",
                          "availableLanguage": "Portuguese", "areaServed": "BR"},
     }
@@ -163,9 +163,9 @@ def main():
 
     # ------------- home
     render("home.html", "index.html", {
-        "title": "Ribeiro & Flores Advocacia | Advogados Online em Todo o Brasil",
+        "title": "Josué Ribeiro Advocacia | Advogados Online em Todo o Brasil",
         "description": "Advocacia estratégica nas áreas Trabalhista, Previdenciária, Cível, do Consumidor e "
-                       "Empresarial. Atendimento direto com os sócios, online em todo o Brasil.",
+                       "Empresarial. Atendimento direto com os advogados, online em todo o Brasil.",
         "section": "home",
         "jsonld": [org_ld(), {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"],
                               "url": SITE["url"] + "/", "inLanguage": "pt-BR", "publisher": {"@id": ORG_ID}}],
@@ -174,8 +174,8 @@ def main():
 
     # ------------- escritório
     render("escritorio.html", "escritorio/index.html", {
-        "title": "O Escritório | Ribeiro & Flores Advocacia",
-        "description": "Conheça a Ribeiro & Flores Advocacia: advocacia moderna, técnica e próxima, com atendimento "
+        "title": "O Escritório | Josué Ribeiro Advocacia",
+        "description": "Conheça a Josué Ribeiro Advocacia: advocacia moderna, técnica e próxima, com atendimento "
                        "humanizado e online para pessoas e empresas de todo o Brasil.",
         "section": "escritorio",
         "jsonld": [breadcrumb_ld([("Início", "/"), ("O Escritório", "/escritorio/")])],
@@ -193,18 +193,18 @@ def main():
             ld["sameAs"] = [f"https://www.instagram.com/{p['instagram']}/"]
         persons.append(ld)
     render("socios.html", "socios/index.html", {
-        "title": "Sócios | Josué Ribeiro e Renata Flores | Ribeiro & Flores Advocacia",
-        "description": "Conheça Josué Ribeiro e Renata Flores, advogados sócios fundadores da Ribeiro & Flores "
+        "title": "Advogados | Josué Ribeiro e Renata Flores | Josué Ribeiro Advocacia",
+        "description": "Conheça Josué Ribeiro e Renata Flores, advogados da Josué Ribeiro Advocacia "
                        "Advocacia: trajetória, áreas de atuação e forma de trabalho.",
         "section": "socios",
-        "jsonld": [breadcrumb_ld([("Início", "/"), ("Sócios", "/socios/")])] + persons,
+        "jsonld": [breadcrumb_ld([("Início", "/"), ("Advogados", "/socios/")])] + persons,
     }, priority="0.8")
 
     # ------------- áreas
     render("areas.html", "areas/index.html", {
-        "title": "Áreas de Atuação | Ribeiro & Flores Advocacia",
+        "title": "Áreas de Atuação | Josué Ribeiro Advocacia",
         "description": "Direito Trabalhista, Previdenciário, do Consumidor, Civil e Empresarial. Conheça as áreas de "
-                       "atuação da Ribeiro & Flores Advocacia, com atendimento online em todo o Brasil.",
+                       "atuação da Josué Ribeiro Advocacia, com atendimento online em todo o Brasil.",
         "section": "areas",
         "jsonld": [breadcrumb_ld([("Início", "/"), ("Áreas de atuação", "/areas/")])],
     }, priority="0.9")
@@ -212,7 +212,7 @@ def main():
         related = [x for x in arts if x["category"] == a["key"]]
         related += [x for x in arts if x not in related]
         render("area.html", f"areas/{a['slug']}/index.html", {
-            "title": f"{a['seo_title']} | Ribeiro & Flores Advocacia",
+            "title": f"{a['seo_title']} | Josué Ribeiro Advocacia",
             "description": a["description"],
             "section": "areas",
             "wa": a["wa"],
@@ -228,12 +228,12 @@ def main():
 
     # ------------- artigos
     render("blog.html", "artigos/index.html", {
-        "title": "Artigos Jurídicos | Ribeiro & Flores Advocacia",
+        "title": "Artigos Jurídicos | Josué Ribeiro Advocacia",
         "description": "Artigos sobre direitos trabalhistas, INSS, direito do consumidor, contratos e empresas, "
-                       "escritos em linguagem clara pela Ribeiro & Flores Advocacia.",
+                       "escritos em linguagem clara pela Josué Ribeiro Advocacia.",
         "section": "artigos",
         "jsonld": [breadcrumb_ld([("Início", "/"), ("Artigos", "/artigos/")]),
-                   {"@context": "https://schema.org", "@type": "Blog", "name": "Artigos Jurídicos — Ribeiro & Flores",
+                   {"@context": "https://schema.org", "@type": "Blog", "name": "Artigos Jurídicos — Josué Ribeiro Advocacia",
                     "url": SITE["url"] + "/artigos/", "publisher": {"@id": ORG_ID},
                     "blogPost": [{"@type": "BlogPosting", "headline": x["title"],
                                   "url": f"{SITE['url']}/artigos/{x['slug']}/", "datePublished": x["date"]} for x in arts]}],
@@ -245,7 +245,7 @@ def main():
         related += [x for x in arts if x["category"] == p["category"] and x is not p and x not in related]
         related += [x for x in arts if x is not p and x not in related]
         render("article.html", f"artigos/{p['slug']}/index.html", {
-            "title": f"{p['title']} | Ribeiro & Flores Advocacia",
+            "title": f"{p['title']} | Josué Ribeiro Advocacia",
             "description": p["excerpt"],
             "section": "artigos",
             "og_type": "article",
@@ -269,8 +269,8 @@ def main():
 
     # ------------- contato
     render("contato.html", "contato/index.html", {
-        "title": "Contato | Agende seu Atendimento | Ribeiro & Flores Advocacia",
-        "description": f"Fale com a Ribeiro & Flores Advocacia pelo WhatsApp {SITE['phone_display']}, e-mail ou "
+        "title": "Contato | Agende seu Atendimento | Josué Ribeiro Advocacia",
+        "description": f"Fale com a Josué Ribeiro Advocacia pelo WhatsApp {SITE['phone_display']}, e-mail ou "
                        "formulário. Atendimento online em todo o Brasil, de segunda a sexta, das 8h às 19h.",
         "section": "contato",
         "jsonld": [breadcrumb_ld([("Início", "/"), ("Contato", "/contato/")]), org_ld()],
@@ -278,31 +278,31 @@ def main():
 
     # ------------- obrigado / legal / 404
     render("simple.html", "obrigado/index.html", {
-        "title": "Mensagem enviada | Ribeiro & Flores Advocacia", "description": "Recebemos sua mensagem.",
+        "title": "Mensagem enviada | Josué Ribeiro Advocacia", "description": "Recebemos sua mensagem.",
         "noindex": True, "hide_wa": True,
     }, in_sitemap=False, simple={
         "icon": "check", "eyebrow": "Mensagem recebida", "title": "Obrigado pelo contato.",
         "text": "Nossa equipe vai analisar sua solicitação e retornará em breve pelo telefone ou e-mail informado.",
-        "wa": C.wa("Olá! Acabei de enviar uma mensagem pelo site da Ribeiro & Flores Advocacia."),
+        "wa": C.wa("Olá! Acabei de enviar uma mensagem pelo site da Josué Ribeiro Advocacia."),
         "links": [("Artigos", "/artigos/"), ("Áreas de atuação", "/areas/")]})
     lp = L.privacy(SITE)
     render("legal.html", "privacidade/index.html", {
-        "title": "Política de Privacidade | Ribeiro & Flores Advocacia",
-        "description": "Saiba como a Ribeiro & Flores Advocacia coleta, utiliza e protege seus dados pessoais, nos termos da LGPD.",
+        "title": "Política de Privacidade | Josué Ribeiro Advocacia",
+        "description": "Saiba como a Josué Ribeiro Advocacia coleta, utiliza e protege seus dados pessoais, nos termos da LGPD.",
     }, priority="0.3", changefreq="yearly", legal=lp)
     lt = L.terms(SITE)
     render("legal.html", "termos-de-uso/index.html", {
-        "title": "Termos de Uso | Ribeiro & Flores Advocacia",
-        "description": "Termos de uso e aviso legal do site da Ribeiro & Flores Advocacia.",
+        "title": "Termos de Uso | Josué Ribeiro Advocacia",
+        "description": "Termos de uso e aviso legal do site da Josué Ribeiro Advocacia.",
     }, priority="0.3", changefreq="yearly", legal=lt)
     render("simple.html", "404.html", {
-        "title": "Página não encontrada | Ribeiro & Flores Advocacia",
+        "title": "Página não encontrada | Josué Ribeiro Advocacia",
         "description": "A página que você procura não foi encontrada.", "noindex": True,
         "canonical": SITE["url"] + "/404.html",
     }, in_sitemap=False, absolute=True, simple={
         "eyebrow": "Erro 404", "title": "Página não encontrada.",
         "text": "O endereço pode ter mudado. Veja abaixo os caminhos mais procurados ou fale com a gente.",
-        "links": [("Áreas de atuação", "/areas/"), ("Artigos", "/artigos/"), ("Sócios", "/socios/"), ("Contato", "/contato/")]})
+        "links": [("Áreas de atuação", "/areas/"), ("Artigos", "/artigos/"), ("Advogados", "/socios/"), ("Contato", "/contato/")]})
 
     # ------------- redirecionamentos das URLs antigas (.html)
     redirects = {
@@ -316,7 +316,8 @@ def main():
         "direito-empresarial.html": "areas/direito-empresarial/",
     }
     for a in C.ARTICLES:
-        redirects[a["old"]] = f"artigos/{a['slug']}/"
+        if a.get("old"):
+            redirects[a["old"]] = f"artigos/{a['slug']}/"
     for old, new in redirects.items():
         target = SITE["url"] + "/" + new
         (ROOT / old).write_text(
@@ -340,7 +341,7 @@ def main():
         "User-agent: *\nAllow: /\nDisallow: /obrigado/\nDisallow: /_build/\n\n"
         f"Sitemap: {SITE['url']}/sitemap.xml\n", encoding="utf-8")
     (ROOT / "site.webmanifest").write_text(
-        '{"name":"Ribeiro & Flores Advocacia","short_name":"Ribeiro & Flores","lang":"pt-BR",'
+        '{"name":"Josué Ribeiro Advocacia","short_name":"Josué Ribeiro","lang":"pt-BR",'
         f'"start_url":"{BASE_PATH}/","display":"standalone","background_color":"#0b0b0c","theme_color":"#0b0b0c",'
         '"icons":[{"src":"assets/img/opt/icon-192.png","sizes":"192x192","type":"image/png"},'
         '{"src":"assets/img/opt/icon-512.png","sizes":"512x512","type":"image/png"}]}\n', encoding="utf-8")

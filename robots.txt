@@ -3,4 +3,4 @@ Allow: /
 Disallow: /obrigado/
 Disallow: /_build/
 
-Sitemap: https://jr-ribeiro-e-flores.github.io/JR-Ribeiro-Flores/sitemap.xml
+Sitemap: https://josueribeiroadv.github.io/sitemap.xml

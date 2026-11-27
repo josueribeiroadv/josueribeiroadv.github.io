@@ -530,3 +530,9 @@ body.menu-open .wa-float{display:none}
 .mt-s{margin-top:16px}.mt-m{margin-top:36px}.mt-l{margin-top:64px}.mb-0{margin-bottom:0}.mb-m{margin-bottom:36px}
 .center{text-align:center}
 .notfound{min-height:80svh;display:flex;align-items:center}
+.ig-list{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.ig-list a{display:inline-flex;align-items:center;gap:8px;padding:8px 16px 8px 12px;border:1px solid var(--line-strong);border-radius:999px;font-size:14px;transition:border-color .3s,color .3s}
+.ig-list .ico{width:17px;height:17px;color:var(--accent)}
+.ig-list a:hover{border-color:var(--accent);color:var(--accent)}
+.site-footer .ig-list a{border-color:rgba(255,255,255,.18)}
+.site-footer .ig-list a:hover{border-color:#eeebe5;color:#eeebe5}

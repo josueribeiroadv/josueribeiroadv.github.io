@@ -7,8 +7,8 @@
   <div class="container">
     <div class="hero__grid">
       <div>
-        <span class="eyebrow" data-hero style="--d:80ms">Ribeiro &amp; Flores Advocacia</span>
-        <h1 class="display" id="hero-title" data-hero style="--d:200ms">Advocacia estratégica, conduzida <em>pessoalmente</em> pelos sócios.</h1>
+        <span class="eyebrow" data-hero style="--d:80ms">Josué Ribeiro Advocacia</span>
+        <h1 class="display" id="hero-title" data-hero style="--d:200ms">Advocacia estratégica, conduzida <em>pessoalmente</em> pelos advogados.</h1>
         <p class="lead" data-hero style="--d:360ms">Atuação nas áreas Trabalhista, Previdenciária, Cível, do Consumidor e Empresarial, com atendimento reservado e online em todo o Brasil.</p>
         <div class="btn-row" data-hero style="--d:500ms">
           <a class="btn" href="{{ url('/contato/') }}">Agendar uma consulta {{ m.icon('arrow') }}</a>
@@ -19,13 +19,13 @@
         {% for p in partners %}
         <figure class="hero__portrait" data-hero style="--d:{{ 300 + loop.index0 * 180 }}ms">
           <a href="{{ url('/socios/') }}#{{ p.key }}">{{ m.img(p.photo ~ '-bw', [420, 720], p.name ~ ', ' ~ p.role, sizes='(max-width:980px) 45vw, 22vw', eager=true, w=720, h=960) }}</a>
-          <figcaption><strong>{{ p.name }}</strong>{{ 'Sócio fundador' if loop.first else 'Sócia fundadora' }}</figcaption>
+          <figcaption><strong>{{ p.name }}</strong>{{ 'Advogado fundador' if loop.first else 'Advogada' }}</figcaption>
         </figure>
         {% endfor %}
       </div>
     </div>
     <ul class="hero__facts" data-hero style="--d:700ms">
-      <li>{{ m.icon('users') }}<div><strong>Atendimento pelos sócios</strong>Do primeiro contato à solução</div></li>
+      <li>{{ m.icon('users') }}<div><strong>Atendimento pelos advogados</strong>Do primeiro contato à solução</div></li>
       <li>{{ m.icon('lock') }}<div><strong>Sigilo profissional</strong>Confidencialidade absoluta</div></li>
       <li>{{ m.icon('globe') }}<div><strong>Todo o Brasil</strong>Reuniões por vídeo</div></li>
       <li>{{ m.icon('clock') }}<div><strong>Seg. a sex., 8h às 19h</strong>Agendamento facilitado</div></li>
@@ -51,8 +51,8 @@
         <h2 class="h2" id="sobre-title">Uma advocacia técnica, discreta e próxima.</h2>
       </div>
       <div data-reveal style="--d:120ms">
-        <p class="lead">A Ribeiro &amp; Flores nasceu para oferecer o padrão de atendimento de um grande escritório com a atenção de quem conhece cada cliente pelo nome.</p>
-        <p class="muted">Cada caso é estudado em profundidade e conduzido pessoalmente pelos sócios. Combinamos conhecimento jurídico, estratégia e tecnologia para construir soluções seguras para pessoas e empresas, com ética, responsabilidade e comunicação clara em todas as etapas.</p>
+        <p class="lead">A Josué Ribeiro Advocacia nasceu para oferecer o padrão de atendimento de um grande escritório com a atenção de quem conhece cada cliente pelo nome.</p>
+        <p class="muted">Cada caso é estudado em profundidade e conduzido pessoalmente pelos advogados. Combinamos conhecimento jurídico, estratégia e tecnologia para construir soluções seguras para pessoas e empresas, com ética, responsabilidade e comunicação clara em todas as etapas.</p>
         <a class="link mt-s" href="{{ url('/escritorio/') }}">Nossa forma de trabalhar {{ m.icon('arrow') }}</a>
       </div>
     </div>
@@ -79,11 +79,11 @@
 <section class="section" aria-labelledby="dif-title">
   <div class="container">
     <div class="section-head" data-reveal>
-      <span class="eyebrow">Por que a Ribeiro &amp; Flores</span>
+      <span class="eyebrow">Por que a Josué Ribeiro Advocacia</span>
       <h2 class="h2" id="dif-title">O padrão que orienta cada atendimento.</h2>
     </div>
     <div class="pillars" data-stagger="110">
-      <div class="pillar" data-reveal><span class="pillar__n">I.</span><h3 class="h3">Os sócios no seu caso</h3><p>Nada de repasses: quem analisa, decide e acompanha a sua demanda são os advogados fundadores.</p></div>
+      <div class="pillar" data-reveal><span class="pillar__n">I.</span><h3 class="h3">Os advogados no seu caso</h3><p>Nada de repasses: quem analisa, decide e acompanha a sua demanda são os próprios advogados.</p></div>
       <div class="pillar" data-reveal><span class="pillar__n">II.</span><h3 class="h3">Estratégia antes da ação</h3><p>Avaliamos riscos, custos e caminhos possíveis antes de qualquer medida, judicial ou não.</p></div>
       <div class="pillar" data-reveal><span class="pillar__n">III.</span><h3 class="h3">Clareza absoluta</h3><p>Você entende cada etapa, sem juridiquês, e recebe retorno sobre cada andamento.</p></div>
       <div class="pillar" data-reveal><span class="pillar__n">IV.</span><h3 class="h3">Ética e sigilo</h3><p>Atuação pautada pelo Código de Ética da OAB e confidencialidade em todas as informações.</p></div>
@@ -96,10 +96,10 @@
   <div class="container">
     <div class="section-head section-head--row">
       <div data-reveal>
-        <span class="eyebrow">Sócios</span>
+        <span class="eyebrow">Advogados</span>
         <h2 class="h2" id="socios-title">Quem conduz o seu caso.</h2>
       </div>
-      <a class="link" href="{{ url('/socios/') }}" data-reveal>Conheça os sócios {{ m.icon('arrow') }}</a>
+      <a class="link" href="{{ url('/socios/') }}" data-reveal>Conheça os advogados {{ m.icon('arrow') }}</a>
     </div>
     <div class="partner-feature" data-stagger="160">
       {% for p in partners %}
@@ -127,7 +127,7 @@
     <ol class="steps" data-stagger="120">
       <li class="step" data-reveal><span class="step__n">01</span><h3 class="h4">Primeiro contato</h3><p>Pelo WhatsApp ou formulário, você conta brevemente o que aconteceu.</p></li>
       <li class="step" data-reveal><span class="step__n">02</span><h3 class="h4">Análise do caso</h3><p>Reunimos os documentos necessários, enviados por foto ou PDF, e estudamos sua situação.</p></li>
-      <li class="step" data-reveal><span class="step__n">03</span><h3 class="h4">Reunião com os sócios</h3><p>Apresentamos caminhos, riscos e custos com transparência, por vídeo ou telefone.</p></li>
+      <li class="step" data-reveal><span class="step__n">03</span><h3 class="h4">Reunião com os advogados</h3><p>Apresentamos caminhos, riscos e custos com transparência, por vídeo ou telefone.</p></li>
       <li class="step" data-reveal><span class="step__n">04</span><h3 class="h4">Condução do caso</h3><p>Cuidamos de tudo e mantemos você informado sobre cada andamento.</p></li>
     </ol>
   </div>
@@ -149,6 +149,6 @@
   </div>
 </section>
 
-{{ m.cta_band('Seu caso merece <em>estratégia</em> desde o primeiro dia.', 'Converse diretamente com os sócios. Analisamos sua situação e mostramos, com clareza, os caminhos possíveis.') }}
+{{ m.cta_band('Seu caso merece <em>estratégia</em> desde o primeiro dia.', 'Converse diretamente com os advogados. Analisamos sua situação e mostramos, com clareza, os caminhos possíveis.') }}
 
 {% endblock %}

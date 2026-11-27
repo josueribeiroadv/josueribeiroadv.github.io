@@ -3,10 +3,10 @@
 <section class="page-hero">
   <img class="page-hero__crest" src="{{ asset('img/opt/crest-208.webp') }}" alt="" width="176" height="208">
   <div class="container">
-    {{ m.crumbs([('Início','/'),('Sócios',None)]) }}
-    <span class="eyebrow" data-reveal>Sócios</span>
+    {{ m.crumbs([('Início','/'),('Advogados',None)]) }}
+    <span class="eyebrow" data-reveal>Advogados</span>
     <h1 class="display" data-reveal>Excelência jurídica construída por pessoas.</h1>
-    <p class="lead" data-reveal>A Ribeiro &amp; Flores Advocacia foi fundada por Josué Ribeiro e Renata Flores, unidos pelo propósito de construir uma advocacia moderna, estratégica e próxima de seus clientes.</p>
+    <p class="lead" data-reveal>A Josué Ribeiro Advocacia foi fundada por Josué Ribeiro e conta com a atuação conjunta da advogada Renata Flores, unidos pelo propósito de construir uma advocacia moderna, estratégica e próxima de seus clientes.</p>
     <nav class="btn-row" aria-label="Perfis" data-reveal>
       {% for p in partners %}<a class="btn btn--ghost btn--sm" href="#{{ p.key }}">{{ p.name }}</a>{% endfor %}
     </nav>
@@ -19,7 +19,7 @@
     <article class="profile{% if loop.index is even %} profile--rev{% endif %}">
       <div class="profile__media">
         <div data-reveal="{{ 'left' if loop.index is odd else 'right' }}">
-          {{ m.img(p.photo ~ '-bw', [420, 720], p.name ~ ', ' ~ p.role ~ ' da Ribeiro & Flores Advocacia', sizes='(max-width:980px) 90vw, 40vw', eager=loop.first, w=720, h=960) }}
+          {{ m.img(p.photo ~ '-bw', [420, 720], p.name ~ ', ' ~ p.role ~ ' da Josué Ribeiro Advocacia', sizes='(max-width:980px) 90vw, 40vw', eager=loop.first, w=720, h=960) }}
         </div>
       </div>
       <div data-reveal>
@@ -67,7 +67,7 @@
         <h2 class="h2">Uma advocacia mais próxima, estratégica e eficiente.</h2>
       </div>
       <div data-reveal>
-        <p class="lead">A construção da Ribeiro &amp; Flores nasce da união entre conhecimento jurídico, dedicação e o propósito de oferecer uma advocacia diferente.</p>
+        <p class="lead">A construção do escritório nasce da união entre conhecimento jurídico, dedicação e o propósito de oferecer uma advocacia diferente.</p>
         <p class="muted">Acreditamos que o advogado não deve atuar apenas quando o problema já existe, mas também ajudar a prevenir riscos, apoiar a tomada de decisões e construir soluções seguras.</p>
         <p class="muted">Nossa atuação é guiada pela busca constante por atualização, aperfeiçoamento técnico e compreensão das necessidades reais de cada cliente.</p>
       </div>
@@ -80,5 +80,5 @@
   </div>
 </section>
 
-{{ m.cta_band('Uma advocacia feita para <em>entender você</em>.', 'Converse diretamente com os sócios e transforme desafios jurídicos em estratégias e soluções.', 'Falar com um advogado') }}
+{{ m.cta_band('Uma advocacia feita para <em>entender você</em>.', 'Converse diretamente com os advogados e transforme desafios jurídicos em estratégias e soluções.', 'Falar com um advogado') }}
 {% endblock %}

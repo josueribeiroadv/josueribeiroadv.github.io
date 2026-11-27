@@ -35,7 +35,7 @@ Em `PARTNERS` (content.py), preencha `oab`, `education` (formação) e `experien
 ## Domínio próprio (ribeiroeflores.adv.br)
 1. Registre o domínio no Registro.br (domínios `.adv.br` exigem inscrição na OAB).
 2. No Registro.br, aponte o DNS: registros **A** para `185.199.108.153`, `185.199.109.153`, `185.199.110.153`,
-   `185.199.111.153` e um **CNAME** `www` → `jr-ribeiro-e-flores.github.io`.
+   `185.199.111.153` e um **CNAME** `www` → `josueribeiroadv.github.io`.
 3. No GitHub: Settings → Pages → Custom domain → `ribeiroeflores.adv.br` e marque **Enforce HTTPS**.
 4. Em `content.py`, troque `"url"` para `"https://ribeiroeflores.adv.br"` e rode o build
    (atualiza links canônicos, sitemap, formulário e imagens de compartilhamento).
