@@ -128,6 +128,10 @@
         <ul>
           {% for a in areas %}<li><a href="{{ url('/areas/' ~ a.slug ~ '/') }}">{{ a.name }}</a></li>{% endfor %}
         </ul>
+        <h2 style="margin-top:24px">Atendimento na região</h2>
+        <ul>
+          {% for lp in local_pages %}<li><a href="{{ url('/' ~ lp.slug ~ '/') }}">{{ lp.name }}</a></li>{% endfor %}
+        </ul>
       </div>
       <div>
         <h2>Atendimento</h2>

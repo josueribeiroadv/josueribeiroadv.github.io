@@ -14,7 +14,7 @@ SITE = {
     "short": "Josué Ribeiro",
     # Endereço público do site, SEM barra no final.
     # Quando o domínio próprio estiver ativo, troque por "https://ribeiroeflores.adv.br"
-    "url": "https://josueribeiroadv.github.io",
+    "url": "https://josueribeiroadv.adv.br",
     "phone_display": "(51) 99522-5270",
     "phone_e164": "+5551995225270",
     "whatsapp": "5551995225270",
@@ -27,7 +27,7 @@ SITE = {
     "region": "RS",
     "service_area": "Atendimento online em todo o Brasil",
     # Redes sociais (deixe vazio "" para ocultar)
-    "instagram": "",
+    "instagram": "https://www.instagram.com/josue_ribeiro.adv/",
     "linkedin": "",
     "facebook": "",
     # Link "Avaliar no Google" do Perfil da Empresa
@@ -368,6 +368,122 @@ AREAS = [
     },
 ]
 AREA_BY_KEY = {a["key"]: a for a in AREAS}
+
+# ======================================================================
+# PÁGINAS LOCAIS (SEO local: advogado trabalhista por cidade)
+# Conteúdo informativo, sem promessa de resultado (Provimento 205/2021).
+# ======================================================================
+LOCAL_PAGES = [
+    {
+        "slug": "advogado-trabalhista-nova-santa-rita",
+        "city": "Nova Santa Rita",
+        "name": "Advogado Trabalhista em Nova Santa Rita",
+        "seo_title": "Advogado Trabalhista em Nova Santa Rita",
+        "description": "Advogado trabalhista em Nova Santa Rita com atendimento online: rescisão, horas extras, "
+                       "FGTS, assédio moral e rescisão indireta. Análise do seu caso por vídeo, sem sair de casa.",
+        "lead": "Atendimento trabalhista online para quem mora ou trabalha em Nova Santa Rita, com análise "
+                "personalizada do seu caso e reunião por vídeo, sem deslocamento.",
+        "intro": [
+            "Quem trabalha em Nova Santa Rita e enfrenta problemas como rescisão calculada errada, horas extras "
+            "não pagas, FGTS sem depósito ou pressão para pedir demissão nem sempre sabe por onde começar. "
+            "A Josué Ribeiro Advocacia atende trabalhadores da cidade de forma 100% online, do primeiro contato "
+            "pelo WhatsApp à condução do caso, com documentos enviados por foto ou PDF.",
+            "O atendimento é conduzido pessoalmente pelos advogados, com explicação clara de cada etapa, sem "
+            "juridiquês. Antes de qualquer medida, analisamos os documentos, os prazos e os caminhos possíveis, "
+            "incluindo a tentativa de acordo quando ela é vantajosa para você.",
+        ],
+        "faq": [
+            ("Vocês atendem quem mora em Nova Santa Rita?",
+             "Sim. O atendimento é online, por vídeo ou telefone, para trabalhadores de Nova Santa Rita e de "
+             "toda a região. Você não precisa se deslocar para a primeira conversa nem para enviar documentos."),
+            ("Preciso ir até um escritório para ser atendido?",
+             "Não. Todo o atendimento acontece de forma digital: primeiro contato pelo WhatsApp, reunião por "
+             "vídeo e documentos por foto ou PDF. Quando o caso exige audiência, orientamos você sobre cada "
+             "etapa com antecedência."),
+            ("Fui demitido e acho que a rescisão veio errada. O que faço?",
+             "Guarde o termo de rescisão, os contracheques e o extrato do FGTS e procure orientação o quanto "
+             "antes, porque existem prazos para reclamar. Na análise inicial, conferimos os valores e "
+             "explicamos o que pode ser questionado."),
+            ("Como são combinados os honorários?",
+             "Os honorários são definidos após a análise do caso, com contrato claro e transparente, conforme "
+             "as regras da OAB. Você sabe exatamente o que está contratando antes de decidir."),
+        ],
+        "cta": "Trabalha em Nova Santa Rita e tem uma dúvida trabalhista?",
+    },
+    {
+        "slug": "advogado-trabalhista-canoas",
+        "city": "Canoas",
+        "name": "Advogado Trabalhista em Canoas",
+        "seo_title": "Advogado Trabalhista em Canoas",
+        "description": "Advogado trabalhista em Canoas com atendimento online: demissão, verbas rescisórias, "
+                       "horas extras, FGTS e assédio moral. Análise do caso por vídeo, direto com os advogados.",
+        "lead": "Atendimento trabalhista online para trabalhadores e empresas de Canoas, com estratégia antes "
+                "da ação e acompanhamento próximo em cada etapa.",
+        "intro": [
+            "Canoas concentra indústrias, comércio e serviços, e com isso uma rotina intensa de contratações, "
+            "jornadas estendidas e desligamentos. Quando surgem dúvidas sobre verbas rescisórias, banco de "
+            "horas, adicional de insalubridade ou justa causa, a análise técnica dos documentos faz diferença "
+            "antes de qualquer decisão.",
+            "A Josué Ribeiro Advocacia atende Canoas de forma 100% online, com reunião por vídeo, envio de "
+            "documentos por foto ou PDF e retorno claro sobre riscos, prazos e caminhos possíveis. O "
+            "atendimento é feito pelos próprios advogados, do primeiro contato à solução do caso.",
+        ],
+        "faq": [
+            ("Vocês atendem trabalhadores de Canoas?",
+             "Sim. Atendemos Canoas e toda a região metropolitana de forma online, com reunião por vídeo e "
+             "acompanhamento digital do caso."),
+            ("A empresa quer que eu peça demissão. Preciso aceitar?",
+             "Não necessariamente. Quando a empresa comete falta grave, como atraso reiterado de salário, "
+             "falta de depósito do FGTS ou assédio moral, pode existir o caminho da rescisão indireta, em "
+             "que o trabalhador sai com os direitos de uma demissão sem justa causa. Cada caso exige análise "
+             "dos fatos e das provas."),
+            ("Quanto tempo tenho para reclamar meus direitos?",
+             "Em regra, o trabalhador tem até 2 anos após o fim do contrato para entrar com a reclamação, "
+             "podendo cobrar os últimos 5 anos. Como existem exceções, o ideal é buscar orientação logo "
+             "após o desligamento."),
+            ("Vocês atendem empresas de Canoas também?",
+             "Sim. Atuamos na defesa de empresas em reclamações trabalhistas e na prevenção de passivos, com "
+             "análise de contratos, jornadas e rotinas internas."),
+        ],
+        "cta": "Trabalha ou tem empresa em Canoas e precisa de orientação trabalhista?",
+    },
+    {
+        "slug": "advogado-trabalhista-porto-alegre",
+        "city": "Porto Alegre",
+        "name": "Advogado Trabalhista em Porto Alegre",
+        "seo_title": "Advogado Trabalhista em Porto Alegre",
+        "description": "Advogado trabalhista em Porto Alegre com atendimento online: rescisão, horas extras, "
+                       "FGTS, justa causa e assédio moral. Reunião por vídeo, sem sair de casa ou do trabalho.",
+        "lead": "Atendimento trabalhista online para Porto Alegre, com análise documental completa e reunião "
+                "por vídeo no horário que cabe na sua rotina.",
+        "intro": [
+            "Em Porto Alegre, a rotina de quem trabalha em comércio, serviços, saúde, tecnologia ou no setor "
+            "público costuma gerar dúvidas recorrentes sobre jornada, horas extras, adicional noturno, "
+            "demissão e direitos na rescisão. Entender o que a lei garante, com base nos seus documentos, é "
+            "o primeiro passo para decidir com segurança.",
+            "A Josué Ribeiro Advocacia atende a capital de forma 100% online: primeiro contato pelo WhatsApp, "
+            "análise dos documentos enviados por foto ou PDF e reunião por vídeo com os advogados. Você "
+            "recebe uma explicação clara dos caminhos possíveis, dos prazos e dos riscos de cada alternativa.",
+        ],
+        "faq": [
+            ("O atendimento para Porto Alegre é online mesmo?",
+             "Sim. Todo o atendimento é digital, com reunião por vídeo e documentos por foto ou PDF. Isso "
+             "evita deslocamentos e permite encaixar a conversa na sua rotina de trabalho."),
+            ("Não assinei a advertência. Isso pode virar justa causa?",
+             "A recusa em assinar uma advertência, por si só, não configura justa causa. A assinatura indica "
+             "ciência, não concordância. Se a situação evoluir para uma punição maior, guarde os documentos "
+             "e busque orientação."),
+            ("Meu FGTS não está sendo depositado. O que posso fazer?",
+             "A falta de depósito do FGTS é uma falta grave da empresa e pode fundamentar a rescisão "
+             "indireta, além da cobrança dos valores. Consulte o extrato no aplicativo do FGTS e procure "
+             "análise do seu caso."),
+            ("Vocês atendem casos de assédio moral?",
+             "Sim. Analisamos situações de humilhação, perseguição e pressão no ambiente de trabalho, "
+             "orientando sobre provas, medidas possíveis e reparação, sempre com sigilo absoluto."),
+        ],
+        "cta": "Mora ou trabalha em Porto Alegre e tem uma dúvida sobre seus direitos?",
+    },
+]
 
 # ======================================================================
 # ARTIGOS

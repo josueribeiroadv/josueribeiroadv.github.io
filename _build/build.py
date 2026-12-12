@@ -52,6 +52,7 @@ def asset(p):
 
 env.globals.update(url=url, asset=asset, site=SITE, wa=C.wa, wa_default=C.wa(), version=VERSION,
                    areas=C.AREAS, area_by_key=C.AREA_BY_KEY, partners=C.PARTNERS, categories=C.CATEGORIES,
+                   local_pages=C.LOCAL_PAGES,
                    wa_sent="Olá! Acabei de enviar uma mensagem pelo site da Josué Ribeiro Advocacia.")
 
 NAV = [
@@ -91,7 +92,8 @@ def org_ld():
         "telephone": SITE["phone_e164"],
         "email": SITE["email"],
         "priceRange": "Consulte",
-        "areaServed": {"@type": "Country", "name": "Brasil"},
+        "areaServed": [{"@type": "City", "name": lp["city"]} for lp in C.LOCAL_PAGES]
+                      + [{"@type": "Country", "name": "Brasil"}],
         "address": {"@type": "PostalAddress", "addressLocality": SITE["city"], "addressRegion": SITE["region"],
                     "addressCountry": "BR"},
         "openingHoursSpecification": [{"@type": "OpeningHoursSpecification",
@@ -225,6 +227,29 @@ def main():
                 faq_ld(a["faq"]),
             ],
         }, priority="0.9", a=a, related=related[:3])
+
+    # ------------- páginas locais (advogado trabalhista por cidade)
+    trab = C.AREA_BY_KEY["trabalhista"]
+    trab_related = [x for x in arts if x["category"] == "trabalhista"][:3]
+    for lp in C.LOCAL_PAGES:
+        a = dict(trab)
+        a.update(lp)
+        render("local.html", f"{lp['slug']}/index.html", {
+            "title": f"{lp['seo_title']} | Josué Ribeiro Advocacia",
+            "description": lp["description"],
+            "section": "areas",
+            "wa": trab["wa"],
+            "og_image": "og-area-trabalhista.jpg",
+            "jsonld": [
+                breadcrumb_ld([("Início", "/"), ("Direito Trabalhista", "/areas/direito-trabalhista/"),
+                               (lp["name"], f"/{lp['slug']}/")]),
+                {"@context": "https://schema.org", "@type": "Service", "name": lp["name"],
+                 "serviceType": "Direito Trabalhista", "description": lp["description"],
+                 "provider": {"@id": ORG_ID},
+                 "areaServed": {"@type": "City", "name": lp["city"]}},
+                faq_ld(lp["faq"]),
+            ],
+        }, priority="0.9", a=a, related=trab_related)
 
     # ------------- artigos
     render("blog.html", "artigos/index.html", {

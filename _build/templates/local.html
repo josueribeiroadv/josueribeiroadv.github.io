@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-hero">
+  <div class="container">
+    {{ m.crumbs([('Início','/'),('Direito Trabalhista','/areas/direito-trabalhista/'),(a.name,None)]) }}
+    <span class="eyebrow" data-reveal>Atendimento em {{ a.city }}</span>
+    <h1 class="display" data-reveal>{{ a.name }}</h1>
+    <p class="lead" data-reveal>{{ a.lead }}</p>
+    <div class="btn-row" data-reveal>
+      <a class="btn" href="{{ url('/contato/') }}?area=trabalhista">Solicitar análise do caso {{ m.icon('arrow') }}</a>
+      <a class="btn btn--ghost" href="{{ a.wa }}" target="_blank" rel="noopener">{{ m.icon('whatsapp') }} WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="split">
+      <div data-reveal>
+        <span class="eyebrow">Sobre a atuação</span>
+        <h2 class="h2">Entenda como podemos ajudar em {{ a.city }}.</h2>
+      </div>
+      <div data-reveal>
+        <p class="lead">{{ a.intro[0] }}</p>
+        {% for para in a.intro[1:] %}<p class="muted">{{ para }}</p>{% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section theme-alt" aria-labelledby="sit-title">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Principais situações atendidas</span>
+      <h2 class="h2" id="sit-title">Em que casos atuamos</h2>
+    </div>
+    <div class="situations" data-stagger="70">
+      {% for t, d in a.situations %}
+      <div class="situation" data-reveal>{{ m.icon('check') }}<div><h3 class="h4">{{ t }}</h3><p>{{ d }}</p></div></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section theme-dark" aria-labelledby="how-title">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Como o escritório atua</span>
+      <h2 class="h2" id="how-title">Um caminho claro, do início ao fim.</h2>
+    </div>
+    <ol class="steps" data-stagger="120">
+      {% for t, d in a.how %}<li class="step" data-reveal><span class="step__n">0{{ loop.index }}</span><h3 class="h4">{{ t }}</h3><p>{{ d }}</p></li>{% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="faq-title">
+  <div class="container">
+    <div class="split">
+      <div>
+        <div data-reveal>
+          <span class="eyebrow">Perguntas frequentes</span>
+          <h2 class="h2" id="faq-title">Dúvidas comuns de quem trabalha em {{ a.city }}</h2>
+          <p class="lead">As respostas são gerais. Cada caso tem particularidades que podem mudar a solução adequada.</p>
+        </div>
+        <aside class="aside-card mt-m" data-reveal>
+          <h3 class="h3">{{ a.cta }}</h3>
+          <p>Converse com a nossa equipe e faça uma análise inicial do seu caso.</p>
+          <a class="btn btn--block" href="{{ url('/contato/') }}?area=trabalhista">Falar com um advogado {{ m.icon('arrow') }}</a>
+          <ul>
+            <li>{{ m.icon('clock') }} {{ site.hours_display }}</li>
+            <li>{{ m.icon('globe') }} {{ site.service_area }}</li>
+            <li>{{ m.icon('lock') }} Sigilo profissional</li>
+          </ul>
+        </aside>
+      </div>
+      <div data-reveal>{{ m.faq(a.faq) }}</div>
+    </div>
+  </div>
+</section>
+
+{% if related %}
+<section class="section theme-alt" aria-labelledby="rel-title">
+  <div class="container">
+    <div class="section-head section-head--row">
+      <div data-reveal><span class="eyebrow">Conteúdos relacionados</span><h2 class="h2" id="rel-title">Leia também</h2></div>
+      <a class="link" href="{{ url('/artigos/') }}?categoria=trabalhista" data-reveal>Mais artigos {{ m.icon('arrow') }}</a>
+    </div>
+    <div class="grid grid-3" data-stagger="100">
+      {% for p in related %}<div data-reveal>{{ m.post_card(p) }}</div>{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="section-head" data-reveal style="margin-bottom:32px"><span class="eyebrow">Atendimento na região</span></div>
+    <ul class="tags" style="gap:12px" data-reveal>
+      {% for o in local_pages if o.slug != a.slug %}<li><a href="{{ url('/' ~ o.slug ~ '/') }}">{{ o.name }}</a></li>{% endfor %}
+      <li><a href="{{ url('/areas/direito-trabalhista/') }}">Direito Trabalhista</a></li>
+    </ul>
+  </div>
+</section>
+
+{{ m.cta_band(a.cta, 'Atendimento online, ' ~ site.hours_display|lower ~ '.', 'Solicitar análise do caso', url('/contato/') ~ '?area=trabalhista', a.wa) }}
+{% endblock %}

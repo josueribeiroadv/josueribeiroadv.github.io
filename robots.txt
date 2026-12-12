@@ -3,4 +3,4 @@ Allow: /
 Disallow: /obrigado/
 Disallow: /_build/
 
-Sitemap: https://josueribeiroadv.github.io/sitemap.xml
+Sitemap: https://josueribeiroadv.adv.br/sitemap.xml
