@@ -657,6 +657,26 @@ ARTICLES = [
         "date": "2026-09-23",
         "related": ["contratos-por-que-a-analise-juridica-e-importante", "cobranca-indevida-gera-indenizacao"],
     },
+    {
+        "slug": "rescisao-indireta-quando-a-empresa-descumpre-o-contrato",
+        "body": "rescisao-indireta",
+        "title": "Rescisão indireta: quando a empresa descumpre o contrato",
+        "excerpt": "Salário atrasado, FGTS não depositado e rigor excessivo podem dar ao trabalhador o direito de encerrar o contrato sem pedir demissão. Entenda quando cabe e quais são os direitos.",
+        "category": "trabalhista",
+        "date": "2026-12-12",
+        "author": "josue-ribeiro",
+        "related": ["fui-demitido-quais-sao-meus-direitos", "pedido-de-demissao-ou-acordo-qual-a-diferenca"],
+    },
+    {
+        "slug": "nome-negativado-qual-o-prazo-para-limpar",
+        "body": "nome-negativado",
+        "title": "Nome negativado: qual o prazo para limpar depois de pagar?",
+        "excerpt": "Depois do pagamento ou da primeira parcela do acordo, a empresa tem 5 dias úteis para retirar o nome dos cadastros. Saiba o que fazer quando o prazo passa.",
+        "category": "consumidor",
+        "date": "2026-12-12",
+        "author": "josue-ribeiro",
+        "related": ["cobranca-indevida-gera-indenizacao", "superendividamento-como-renegociar-dividas"],
+    },
 ]
 
 # Autor padrão dos artigos (pode ser trocado por artigo com "author": "josue-ribeiro")
