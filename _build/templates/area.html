@@ -99,7 +99,7 @@
     {% if a.key == 'trabalhista' %}
     <div class="section-head" data-reveal style="margin-bottom:32px"><span class="eyebrow">Atendimento na região</span></div>
     <ul class="tags" style="gap:12px" data-reveal>
-      {% for lp in local_pages %}<li><a href="{{ url('/' ~ lp.slug ~ '/') }}">{{ lp.name }}</a></li>{% endfor %}
+      {% for lp in local_pages if lp.area == a.key %}<li><a href="{{ url('/' ~ lp.slug ~ '/') }}">{{ lp.name }}</a></li>{% endfor %}
     </ul>
     {% endif %}
     <div class="section-head" data-reveal style="margin-bottom:32px"><span class="eyebrow">Outras áreas</span></div>

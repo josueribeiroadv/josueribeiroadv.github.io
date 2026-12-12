@@ -228,28 +228,32 @@ def main():
             ],
         }, priority="0.9", a=a, related=related[:3])
 
-    # ------------- páginas locais (advogado trabalhista por cidade)
-    trab = C.AREA_BY_KEY["trabalhista"]
-    trab_related = [x for x in arts if x["category"] == "trabalhista"][:3]
+    # ------------- páginas locais (advogado por área e cidade)
     for lp in C.LOCAL_PAGES:
-        a = dict(trab)
+        area = C.AREA_BY_KEY[lp.get("area", "trabalhista")]
+        a = dict(area)
         a.update(lp)
+        a["area_key"] = area["key"]
+        a["area_name"] = area["name"]
+        a["area_slug"] = area["slug"]
+        rel = [x for x in arts if x["category"] == area["key"]]
+        rel += [x for x in arts if x not in rel]
         render("local.html", f"{lp['slug']}/index.html", {
             "title": f"{lp['seo_title']} | Josué Ribeiro Advocacia",
             "description": lp["description"],
             "section": "areas",
-            "wa": trab["wa"],
-            "og_image": "og-area-trabalhista.jpg",
+            "wa": area["wa"],
+            "og_image": f"og-area-{area['key']}.jpg",
             "jsonld": [
-                breadcrumb_ld([("Início", "/"), ("Direito Trabalhista", "/areas/direito-trabalhista/"),
+                breadcrumb_ld([("Início", "/"), (area["name"], f"/areas/{area['slug']}/"),
                                (lp["name"], f"/{lp['slug']}/")]),
                 {"@context": "https://schema.org", "@type": "Service", "name": lp["name"],
-                 "serviceType": "Direito Trabalhista", "description": lp["description"],
+                 "serviceType": area["name"], "description": lp["description"],
                  "provider": {"@id": ORG_ID},
                  "areaServed": {"@type": "City", "name": lp["city"]}},
                 faq_ld(lp["faq"]),
             ],
-        }, priority="0.9", a=a, related=trab_related)
+        }, priority="0.9", a=a, related=rel[:3])
 
     # ------------- artigos
     render("blog.html", "artigos/index.html", {

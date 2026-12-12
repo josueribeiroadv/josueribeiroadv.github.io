@@ -376,6 +376,7 @@ AREA_BY_KEY = {a["key"]: a for a in AREAS}
 LOCAL_PAGES = [
     {
         "slug": "advogado-trabalhista-nova-santa-rita",
+        "area": "trabalhista",
         "city": "Nova Santa Rita",
         "name": "Advogado Trabalhista em Nova Santa Rita",
         "seo_title": "Advogado Trabalhista em Nova Santa Rita",
@@ -412,6 +413,7 @@ LOCAL_PAGES = [
     },
     {
         "slug": "advogado-trabalhista-canoas",
+        "area": "trabalhista",
         "city": "Canoas",
         "name": "Advogado Trabalhista em Canoas",
         "seo_title": "Advogado Trabalhista em Canoas",
@@ -449,6 +451,7 @@ LOCAL_PAGES = [
     },
     {
         "slug": "advogado-trabalhista-porto-alegre",
+        "area": "trabalhista",
         "city": "Porto Alegre",
         "name": "Advogado Trabalhista em Porto Alegre",
         "seo_title": "Advogado Trabalhista em Porto Alegre",
@@ -482,6 +485,232 @@ LOCAL_PAGES = [
              "orientando sobre provas, medidas possíveis e reparação, sempre com sigilo absoluto."),
         ],
         "cta": "Mora ou trabalha em Porto Alegre e tem uma dúvida sobre seus direitos?",
+    },
+    {
+        "slug": "advogado-bancario-nova-santa-rita",
+        "area": "bancario",
+        "city": "Nova Santa Rita",
+        "name": "Advogado Bancário em Nova Santa Rita",
+        "seo_title": "Advogado Bancário em Nova Santa Rita",
+        "description": "Advogado bancário em Nova Santa Rita com atendimento online: nome negativado, cobrança "
+                       "indevida, financiamento de veículo e golpes do Pix. Análise do caso por vídeo.",
+        "lead": "Atendimento online para quem mora em Nova Santa Rita e enfrenta problemas com banco, "
+                "financeira ou nome negativado, com análise dos documentos antes de qualquer medida.",
+        "intro": [
+            "Nome sujo por dívida que você não reconhece, parcela de financiamento que não fecha, desconto "
+            "no benefício que ninguém autorizou: problemas com bancos e financeiras fazem parte da rotina "
+            "de muita gente em Nova Santa Rita, e quase sempre chegam acompanhados de cobrança por telefone "
+            "e ameaça de negativação.",
+            "A Josué Ribeiro Advocacia atende a cidade de forma 100% online. Você envia os documentos por "
+            "foto ou PDF, conversamos por vídeo e explicamos, sem juridiquês, o que pode ser questionado, "
+            "quais são os prazos e quais caminhos existem, da reclamação administrativa à ação judicial.",
+        ],
+        "faq": [
+            ("Paguei a dívida e meu nome continua sujo. O que faço?",
+             "Depois do pagamento integral ou da primeira parcela do acordo, a empresa tem 5 dias úteis "
+             "para retirar seu nome dos cadastros de inadimplentes. Se o prazo passou e a negativação "
+             "continua, guarde o comprovante e procure orientação: além da retirada do nome, pode caber "
+             "indenização por dano moral."),
+            ("Meu carro está com parcelas atrasadas. Posso perder o veículo?",
+             "No financiamento com garantia, o atraso pode levar à busca e apreensão do veículo, mas a "
+             "empresa precisa cumprir etapas formais antes disso, e existem defesas possíveis conforme o "
+             "contrato e os valores cobrados. Não espere a situação avançar: traga o contrato e os boletos "
+             "para análise o quanto antes."),
+            ("Apareceu um empréstimo consignado que eu não contratei. E agora?",
+             "Guarde o extrato do benefício ou da conta mostrando os descontos e registre a contestação no "
+             "banco. Descontos sem autorização podem ser anulados, com devolução dos valores e, conforme o "
+             "caso, indenização. Analisamos os documentos e orientamos o passo a passo."),
+            ("O atendimento para Nova Santa Rita é online?",
+             "Sim. Todo o atendimento é digital, com reunião por vídeo e documentos por foto ou PDF. Você "
+             "resolve a primeira conversa sem sair de casa."),
+        ],
+        "cta": "Mora em Nova Santa Rita e tem um problema com banco ou financeira?",
+    },
+    {
+        "slug": "advogado-bancario-canoas",
+        "area": "bancario",
+        "city": "Canoas",
+        "name": "Advogado Bancário em Canoas",
+        "seo_title": "Advogado Bancário em Canoas",
+        "description": "Advogado bancário em Canoas com atendimento online: nome negativado, juros abusivos, "
+                       "financiamento de veículo, consignado e golpes do Pix. Reunião por vídeo.",
+        "lead": "Atendimento online para Canoas em disputas com bancos e financeiras, com leitura do "
+                "contrato e dos extratos antes de qualquer decisão.",
+        "intro": [
+            "Em Canoas, com o comércio e os serviços em ritmo intenso, é comum o consumidor se deparar com "
+            "cartão estourado, financiamento com juros que não param de subir e cobranças de dívidas já "
+            "pagas. Nem toda cobrança é devida, e nem todo contrato precisa ser aceito como está.",
+            "A Josué Ribeiro Advocacia atende Canoas de forma 100% online, com análise documental completa: "
+            "contrato, extratos, comprovantes e o histórico da cobrança. Você recebe uma explicação clara "
+            "do que pode ser revisto, negociado ou levado à Justiça, e dos riscos de cada caminho.",
+        ],
+        "faq": [
+            ("Posso revisar os juros do meu financiamento?",
+             "A revisão é possível quando há abusividade comprovável, como juros muito acima da média de "
+             "mercado, capitalização indevida ou cobranças não previstas no contrato. A análise do "
+             "contrato e do histórico de pagamentos mostra se vale a pena questionar."),
+            ("Caí em um golpe do Pix. O banco tem que devolver?",
+             "Depende das circunstâncias: falhas de segurança, transações fora do seu padrão e demora no "
+             "bloqueio após o aviso podem gerar responsabilidade do banco. Registre o boletim de ocorrência, "
+             "avise o banco imediatamente e guarde os protocolos. Analisamos o caso com esses documentos."),
+            ("Meu nome foi negativado por uma dívida que não é minha.",
+             "Negativação sem dívida ou sem aviso prévio é indevida. Guarde a consulta ao CPF, os protocolos "
+             "de reclamação e qualquer documento da suposta dívida. É possível pedir a retirada do nome e, "
+             "conforme o caso, indenização por dano moral."),
+            ("Vocês atendem quem mora em Canoas sem ir ao escritório?",
+             "Sim. O atendimento é 100% online, por vídeo ou telefone, com documentos enviados por foto ou "
+             "PDF e acompanhamento digital de cada etapa."),
+        ],
+        "cta": "Mora em Canoas e precisa resolver um problema com o banco?",
+    },
+    {
+        "slug": "advogado-bancario-porto-alegre",
+        "area": "bancario",
+        "city": "Porto Alegre",
+        "name": "Advogado Bancário em Porto Alegre",
+        "seo_title": "Advogado Bancário em Porto Alegre",
+        "description": "Advogado bancário em Porto Alegre com atendimento online: nome negativado, cobrança "
+                       "indevida, juros do cartão, financiamento e golpes. Análise por vídeo.",
+        "lead": "Atendimento online para Porto Alegre em questões bancárias, com análise técnica do "
+                "contrato e estratégia antes de qualquer medida.",
+        "intro": [
+            "Na capital, a relação com bancos e financeiras passa por cartão de crédito, financiamentos, "
+            "consignados e contas digitais. Quando surgem cobranças indevidas, juros que fogem do contrato "
+            "ou negativação irregular, o primeiro passo é entender exatamente o que foi contratado e o que "
+            "está sendo cobrado.",
+            "A Josué Ribeiro Advocacia atende Porto Alegre de forma 100% online: você envia contrato, "
+            "extratos e comprovantes por foto ou PDF, e conversamos por vídeo. Explicamos os caminhos "
+            "possíveis, da negociação à ação judicial, com prazos e riscos de cada alternativa.",
+        ],
+        "faq": [
+            ("O rotativo do cartão virou uma bola de neve. Existe saída?",
+             "Desde 2024, os juros do rotativo têm limite legal, e dívidas antigas podem ser renegociadas "
+             "ou revistas quando há cobranças abusivas. Traga as faturas e o contrato para avaliarmos o "
+             "que pode ser questionado e qual a melhor estratégia de negociação."),
+            ("O banco negativou meu nome sem me avisar. Isso pode?",
+             "A inscrição em cadastro de inadimplentes exige comunicação prévia ao consumidor. Sem esse "
+             "aviso, a negativação pode ser considerada indevida, com direito à retirada do nome e, "
+             "conforme o caso, à indenização. Guarde a consulta ao CPF e os registros da cobrança."),
+            ("Tenho várias dívidas e não consigo pagar. O que é o superendividamento?",
+             "A Lei do Superendividamento permite renegociar o conjunto das dívidas de consumo em um plano "
+             "de pagamento que preserve o mínimo para viver. Analisamos suas dívidas e rendas para "
+             "verificar se esse caminho se aplica ao seu caso."),
+            ("Preciso ir a algum lugar para ser atendido?",
+             "Não. O atendimento é online, com reunião por vídeo no horário que cabe na sua rotina e "
+             "documentos enviados de forma digital, com sigilo profissional."),
+        ],
+        "cta": "Mora em Porto Alegre e tem uma dúvida sobre banco ou dívida?",
+    },
+    {
+        "slug": "advogado-consumidor-nova-santa-rita",
+        "area": "consumidor",
+        "city": "Nova Santa Rita",
+        "name": "Advogado do Consumidor em Nova Santa Rita",
+        "seo_title": "Advogado do Consumidor em Nova Santa Rita",
+        "description": "Advogado do consumidor em Nova Santa Rita com atendimento online: cobrança indevida, "
+                       "produto com defeito, compra online e negativação irregular. Análise por vídeo.",
+        "lead": "Atendimento online para consumidores de Nova Santa Rita, com orientação clara sobre "
+                "seus direitos antes de qualquer reclamação ou ação.",
+        "intro": [
+            "Produto que chega com defeito, compra online que nunca aparece, cobrança de serviço que você "
+            "cancelou: os problemas de consumo em Nova Santa Rita costumam começar com uma reclamação "
+            "ignorada pela empresa e a sensação de que não há o que fazer.",
+            "A Josué Ribeiro Advocacia atende a cidade de forma 100% online. Analisamos notas, comprovantes "
+            "e protocolos, explicamos o que o Código de Defesa do Consumidor garante no seu caso e "
+            "indicamos o caminho mais eficiente, da reclamação formal à ação judicial.",
+        ],
+        "faq": [
+            ("Comprei online e quero desistir. Posso devolver?",
+             "Nas compras fora da loja física, você tem 7 dias corridos, contados do recebimento, para "
+             "desistir e receber o valor de volta, incluindo o frete. Guarde o comprovante da compra e o "
+             "registro do pedido de devolução."),
+            ("O produto veio com defeito e a loja não resolve.",
+             "Para produtos duráveis, o prazo para reclamar é de 90 dias. A empresa tem até 30 dias para "
+             "consertar; se não resolver, você pode exigir a troca, o abatimento do preço ou a devolução "
+             "do valor pago. Guarde nota fiscal e protocolos de atendimento."),
+            ("Estão me cobrando um serviço que já cancelei.",
+             "Cobrança por serviço cancelado ou nunca contratado é indevida e pode gerar devolução em "
+             "dobro do que foi pago, além de indenização conforme o caso. Reúna o comprovante do "
+             "cancelamento e as cobranças recebidas."),
+            ("O atendimento é online para quem mora em Nova Santa Rita?",
+             "Sim. Você conversa por vídeo ou telefone e envia os documentos por foto ou PDF, sem precisar "
+             "se deslocar."),
+        ],
+        "cta": "Mora em Nova Santa Rita e teve um problema como consumidor?",
+    },
+    {
+        "slug": "advogado-consumidor-canoas",
+        "area": "consumidor",
+        "city": "Canoas",
+        "name": "Advogado do Consumidor em Canoas",
+        "seo_title": "Advogado do Consumidor em Canoas",
+        "description": "Advogado do consumidor em Canoas com atendimento online: cobrança indevida, planos de "
+                       "saúde, compras online, voos e negativação. Reunião por vídeo.",
+        "lead": "Atendimento online para consumidores de Canoas, com análise dos documentos e estratégia "
+                "proporcional ao tamanho do problema.",
+        "intro": [
+            "Canoas tem um comércio forte e uma rotina de compras presenciais e online. Com isso vêm também "
+            "os atritos: produto com defeito sem troca, voo cancelado sem assistência, plano de saúde "
+            "negando cobertura e cobranças que ninguém reconhece.",
+            "A Josué Ribeiro Advocacia atende Canoas de forma 100% online, com reunião por vídeo e envio "
+            "de documentos por foto ou PDF. Você recebe uma avaliação honesta do caso: o que a lei "
+            "garante, o que pode ser resolvido com uma reclamação bem feita e o que vale levar à Justiça.",
+        ],
+        "faq": [
+            ("Meu voo foi cancelado e fiquei sem assistência. Tenho direitos?",
+             "Em atrasos e cancelamentos, a companhia deve oferecer assistência material conforme o tempo "
+             "de espera e, em muitos casos, reacomodação ou reembolso. Guarde cartões de embarque, "
+             "comprovantes de gastos e os comunicados da companhia. Danos morais podem caber conforme o "
+             "impacto no seu caso."),
+            ("O plano de saúde negou um tratamento. O que posso fazer?",
+             "Negativas de cobertura podem ser questionadas quando o tratamento tem prescrição médica e "
+             "está dentro das coberturas obrigatórias ou do contrato. Guarde a negativa por escrito, o "
+             "relatório médico e o contrato do plano para análise."),
+            ("Recebi cobrança de uma compra que não fiz.",
+             "Conteste a cobrança por escrito e guarde os protocolos. Se o nome for negativado ou a "
+             "cobrança persistir, é possível pedir a anulação da dívida, a retirada da negativação e, "
+             "conforme o caso, indenização."),
+            ("Preciso sair de Canoas para ser atendido?",
+             "Não. Todo o atendimento é online, com reunião por vídeo e acompanhamento digital do caso."),
+        ],
+        "cta": "Mora em Canoas e precisa de ajuda com um problema de consumo?",
+    },
+    {
+        "slug": "advogado-consumidor-porto-alegre",
+        "area": "consumidor",
+        "city": "Porto Alegre",
+        "name": "Advogado do Consumidor em Porto Alegre",
+        "seo_title": "Advogado do Consumidor em Porto Alegre",
+        "description": "Advogado do consumidor em Porto Alegre com atendimento online: cobrança indevida, "
+                       "compras online, planos de saúde, voos e contratos. Análise por vídeo.",
+        "lead": "Atendimento online para Porto Alegre em direito do consumidor, com leitura dos documentos "
+                "e explicação clara dos caminhos possíveis.",
+        "intro": [
+            "Na capital, o consumidor lida com e-commerces, companhias aéreas, planos de saúde, "
+            "telecomunicações e serviços por assinatura. Quando a empresa não cumpre o prometido, a "
+            "dúvida costuma ser a mesma: vale a pena reclamar, e por onde começar?",
+            "A Josué Ribeiro Advocacia atende Porto Alegre de forma 100% online. Analisamos contratos, "
+            "notas e protocolos enviados por foto ou PDF e conversamos por vídeo, indicando a medida "
+            "adequada para cada situação, sem juridiquês e com sigilo profissional.",
+        ],
+        "faq": [
+            ("A loja não entregou minha compra online. E agora?",
+             "Atraso ou falta de entrega gera direito à devolução do valor ou à entrega imediata, conforme "
+             "o caso, e danos podem ser indenizáveis quando há prejuízo comprovado. Guarde o pedido, o "
+             "comprovante de pagamento e as conversas com a loja."),
+            ("Posso cancelar um serviço por assinatura a qualquer momento?",
+             "Em regra, sim. Cancelamentos devem ser facilitados pela empresa, e cobranças após o "
+             "cancelamento são indevidas. Registre o pedido de cancelamento e guarde o protocolo e a "
+             "confirmação."),
+            ("Assinei um contrato e me arrependi. Tem como sair?",
+             "Depende do tipo de contrato e de como ele foi firmado. Contratos de consumo com cláusulas "
+             "abusivas podem ser revistos, e compras fora da loja têm prazo de arrependimento de 7 dias. "
+             "Traga o contrato para avaliarmos as saídas possíveis."),
+            ("Como funciona o atendimento online?",
+             "Primeiro contato pelo WhatsApp, envio dos documentos por foto ou PDF e reunião por vídeo "
+             "com os advogados. Você acompanha cada etapa de forma digital."),
+        ],
+        "cta": "Mora em Porto Alegre e teve um direito de consumidor desrespeitado?",
     },
 ]
 

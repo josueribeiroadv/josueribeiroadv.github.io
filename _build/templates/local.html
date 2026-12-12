@@ -2,12 +2,12 @@
 {% block content %}
 <section class="page-hero">
   <div class="container">
-    {{ m.crumbs([('Início','/'),('Direito Trabalhista','/areas/direito-trabalhista/'),(a.name,None)]) }}
+    {{ m.crumbs([('Início','/'),(a.area_name,'/areas/' ~ a.area_slug ~ '/'),(a.name,None)]) }}
     <span class="eyebrow" data-reveal>Atendimento em {{ a.city }}</span>
     <h1 class="display" data-reveal>{{ a.name }}</h1>
     <p class="lead" data-reveal>{{ a.lead }}</p>
     <div class="btn-row" data-reveal>
-      <a class="btn" href="{{ url('/contato/') }}?area=trabalhista">Solicitar análise do caso {{ m.icon('arrow') }}</a>
+      <a class="btn" href="{{ url('/contato/') }}?area={{ a.area_key }}">Solicitar análise do caso {{ m.icon('arrow') }}</a>
       <a class="btn btn--ghost" href="{{ a.wa }}" target="_blank" rel="noopener">{{ m.icon('whatsapp') }} WhatsApp</a>
     </div>
   </div>
@@ -60,13 +60,13 @@
       <div>
         <div data-reveal>
           <span class="eyebrow">Perguntas frequentes</span>
-          <h2 class="h2" id="faq-title">Dúvidas comuns de quem trabalha em {{ a.city }}</h2>
+          <h2 class="h2" id="faq-title">Dúvidas comuns em {{ a.city }}</h2>
           <p class="lead">As respostas são gerais. Cada caso tem particularidades que podem mudar a solução adequada.</p>
         </div>
         <aside class="aside-card mt-m" data-reveal>
           <h3 class="h3">{{ a.cta }}</h3>
           <p>Converse com a nossa equipe e faça uma análise inicial do seu caso.</p>
-          <a class="btn btn--block" href="{{ url('/contato/') }}?area=trabalhista">Falar com um advogado {{ m.icon('arrow') }}</a>
+          <a class="btn btn--block" href="{{ url('/contato/') }}?area={{ a.area_key }}">Falar com um advogado {{ m.icon('arrow') }}</a>
           <ul>
             <li>{{ m.icon('clock') }} {{ site.hours_display }}</li>
             <li>{{ m.icon('globe') }} {{ site.service_area }}</li>
@@ -84,7 +84,7 @@
   <div class="container">
     <div class="section-head section-head--row">
       <div data-reveal><span class="eyebrow">Conteúdos relacionados</span><h2 class="h2" id="rel-title">Leia também</h2></div>
-      <a class="link" href="{{ url('/artigos/') }}?categoria=trabalhista" data-reveal>Mais artigos {{ m.icon('arrow') }}</a>
+      <a class="link" href="{{ url('/artigos/') }}?categoria={{ a.area_key }}" data-reveal>Mais artigos {{ m.icon('arrow') }}</a>
     </div>
     <div class="grid grid-3" data-stagger="100">
       {% for p in related %}<div data-reveal>{{ m.post_card(p) }}</div>{% endfor %}
@@ -97,11 +97,11 @@
   <div class="container">
     <div class="section-head" data-reveal style="margin-bottom:32px"><span class="eyebrow">Atendimento na região</span></div>
     <ul class="tags" style="gap:12px" data-reveal>
-      {% for o in local_pages if o.slug != a.slug %}<li><a href="{{ url('/' ~ o.slug ~ '/') }}">{{ o.name }}</a></li>{% endfor %}
-      <li><a href="{{ url('/areas/direito-trabalhista/') }}">Direito Trabalhista</a></li>
+      {% for o in local_pages if o.slug != a.slug and o.area == a.area_key %}<li><a href="{{ url('/' ~ o.slug ~ '/') }}">{{ o.name }}</a></li>{% endfor %}
+      <li><a href="{{ url('/areas/' ~ a.area_slug ~ '/') }}">{{ a.area_name }}</a></li>
     </ul>
   </div>
 </section>
 
-{{ m.cta_band(a.cta, 'Atendimento online, ' ~ site.hours_display|lower ~ '.', 'Solicitar análise do caso', url('/contato/') ~ '?area=trabalhista', a.wa) }}
+{{ m.cta_band(a.cta, 'Atendimento online, ' ~ site.hours_display|lower ~ '.', 'Solicitar análise do caso', url('/contato/') ~ '?area={{ a.area_key }}', a.wa) }}
 {% endblock %}
